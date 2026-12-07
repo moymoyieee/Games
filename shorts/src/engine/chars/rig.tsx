@@ -263,7 +263,7 @@ const ACTS: Record<ActName, (c: Ctx) => Pose> = {
   /** crouched behind a shield, peeking */
   hide: (c) => { const p = idle(c); p.tsy = 0.9; p.hy = -0.03; p.sh = -0.02; p.aL = armIK(0.1, 0.24, 1); p.aR = armIK(0.06, 0.12, 1); p.lL = [0.1, 0, 0, 0.35]; p.lR = [0.1, 0, 0, 0.35]; p.y = -0.02; p.lookY = 0.01; return p; },
   /** one hand to the mouth (bite of cheese) */
-  eat: (c) => { const p = idle(c), e = sm(c.lf / 8), ch = pos(Math.sin(c.f * 0.6)); p.aR = blendArm(p.aR, armIK(0.06, SK.NECK + SK.HC - SK.RY * 0.55 - 0.02 * ch, 1), e); p.hd = 0.05; return p; },
+  eat: (c) => { const p = idle(c), e = sm(c.lf / 8), ch = pos(Math.sin(c.f * 0.6)); p.aR = blendArm(p.aR, armIK(0.04, SK.NECK + SK.HC - SK.RY * 0.9 - 0.02 * ch, 1), e); p.hd = 0.07; p.lookY = -0.01; return p; },
   /** big-chested taunt: both fists up and out */
   shout: (c) => { const p = idle(c), e = backOut(c.lf / 8), b = pos(Math.sin(c.f * 0.35 + c.s));
     p.aL = blendArm(p.aL, [1.6 + 0.15 * b, 1.4, 0], e); p.aR = blendArm(p.aR, [1.6 + 0.15 * (1 - b), 1.4, 0], e); p.tsy = 1.04; p.hd = -0.06; p.lL = [0.12, 0, 0, 0]; p.lR = [0.12, 0, 0, 0]; p.y = 0.01 * b; return p; },
