@@ -4,3 +4,7 @@
 - New cast: elijah, baal1-6 (cone caps), ppl1-4; new kit engine/kits/carmel (altars, trench water, fire fall, flames, cloud, rain, idol, well)
 - SFX: 17 real recordings (4 CC BY), 40 cues, accents 7-14 dB / beds 20-28 dB under the voice; mix -16.3 LUFS, peak -3.1 dBFS
 - No music, no subtitles, no overlays
+
+## FINAL render
+- out/04_elijah_carmel_FINAL_1080x1920.mp4: 1080x1920, 30 fps, 1913 frames, 63.79 s, crf 18, 75 MB, no subtitles
+- Loudness -16.4 LUFS, true peak -3.2 dBFS; full decode clean; final_sheet.jpg checked
