@@ -1,0 +1,314 @@
+[
+ {
+  "t": 0.0,
+  "sound": "wind.mp3",
+  "tag": "plain wind",
+  "len": 57.73,
+  "peak_db": null,
+  "rms_db": -42
+ },
+ {
+  "t": 4.92,
+  "sound": "fire-crackle.mp3",
+  "tag": "camp fire",
+  "len": 6.28,
+  "peak_db": null,
+  "rms_db": -38
+ },
+ {
+  "t": 4.92,
+  "sound": "murmur.mp3",
+  "tag": "happy chatter",
+  "len": 3.34,
+  "peak_db": null,
+  "rms_db": -36
+ },
+ {
+  "t": 7.96,
+  "sound": "steps.mp3",
+  "tag": "arrive steps",
+  "len": 2.6,
+  "peak_db": null,
+  "rms_db": -34
+ },
+ {
+  "t": 38.64,
+  "sound": "murmur.mp3",
+  "tag": "babble",
+  "len": 5.69,
+  "peak_db": null,
+  "rms_db": -34
+ },
+ {
+  "t": 45.85,
+  "sound": "steps.mp3",
+  "tag": "scatter steps",
+  "len": 2.79,
+  "peak_db": null,
+  "rms_db": -34
+ },
+ {
+  "t": 3.2,
+  "sound": "deep-whoosh.mp3",
+  "tag": "God comes down",
+  "len": 3.16,
+  "peak_db": -8,
+  "rms_db": null
+ },
+ {
+  "t": 3.86,
+  "sound": "sparkle.mp3",
+  "tag": "hook gleam",
+  "len": 1.4,
+  "peak_db": null,
+  "rms_db": -20
+ },
+ {
+  "t": 13.02,
+  "sound": "bass-hit.mp3",
+  "tag": "bricks idea",
+  "len": 0.79,
+  "peak_db": -17,
+  "rms_db": null
+ },
+ {
+  "t": 15.56,
+  "sound": "stone-drop.mp3",
+  "tag": "bricks stack",
+  "len": 0.45,
+  "peak_db": -4.0285017055005135,
+  "rms_db": null
+ },
+ {
+  "t": 15.91,
+  "sound": "stone-drop.mp3",
+  "tag": "bricks stack",
+  "len": 0.42,
+  "peak_db": -4.782691139997372,
+  "rms_db": null
+ },
+ {
+  "t": 16.26,
+  "sound": "stone-drop.mp3",
+  "tag": "bricks stack",
+  "len": 0.42,
+  "peak_db": -4.82600322567588,
+  "rms_db": null
+ },
+ {
+  "t": 16.61,
+  "sound": "stone-drop.mp3",
+  "tag": "bricks stack",
+  "len": 0.46,
+  "peak_db": -3.6990629490128413,
+  "rms_db": null
+ },
+ {
+  "t": 16.96,
+  "sound": "stone-drop.mp3",
+  "tag": "bricks stack",
+  "len": 0.39,
+  "peak_db": -3.7264424325724583,
+  "rms_db": null
+ },
+ {
+  "t": 17.31,
+  "sound": "stone-drop.mp3",
+  "tag": "bricks stack",
+  "len": 0.41,
+  "peak_db": -4.330283106178957,
+  "rms_db": null
+ },
+ {
+  "t": 17.66,
+  "sound": "stone-drop.mp3",
+  "tag": "bricks stack",
+  "len": 0.43,
+  "peak_db": -3.268691154147504,
+  "rms_db": null
+ },
+ {
+  "t": 18.01,
+  "sound": "stone-drop.mp3",
+  "tag": "bricks stack",
+  "len": 0.39,
+  "peak_db": -4.86025195814673,
+  "rms_db": null
+ },
+ {
+  "t": 18.22,
+  "sound": "fire-crackle.mp3",
+  "tag": "tar fire",
+  "len": 1.4,
+  "peak_db": null,
+  "rms_db": -34
+ },
+ {
+  "t": 23.1,
+  "sound": "sparkle.mp3",
+  "tag": "heavens gleam",
+  "len": 1.6,
+  "peak_db": null,
+  "rms_db": -22
+ },
+ {
+  "t": 28.87,
+  "sound": "stone-drop.mp3",
+  "tag": "build bricks",
+  "len": 0.48,
+  "peak_db": -7.567234749927689,
+  "rms_db": null
+ },
+ {
+  "t": 29.0,
+  "sound": "stone-drop.mp3",
+  "tag": "build bricks",
+  "len": 0.47,
+  "peak_db": -5.551620922639906,
+  "rms_db": null
+ },
+ {
+  "t": 29.13,
+  "sound": "stone-drop.mp3",
+  "tag": "build bricks",
+  "len": 0.45,
+  "peak_db": -6.083259593221449,
+  "rms_db": null
+ },
+ {
+  "t": 29.12,
+  "sound": "deep-whoosh.mp3",
+  "tag": "higher whoosh",
+  "len": 2.92,
+  "peak_db": -14,
+  "rms_db": null
+ },
+ {
+  "t": 29.61,
+  "sound": "stone-drop.mp3",
+  "tag": "build bricks",
+  "len": 0.49,
+  "peak_db": -7.811633075080032,
+  "rms_db": null
+ },
+ {
+  "t": 29.74,
+  "sound": "stone-drop.mp3",
+  "tag": "build bricks",
+  "len": 0.45,
+  "peak_db": -5.958800080454644,
+  "rms_db": null
+ },
+ {
+  "t": 29.87,
+  "sound": "stone-drop.mp3",
+  "tag": "build bricks",
+  "len": 0.44,
+  "peak_db": -6.243314409477083,
+  "rms_db": null
+ },
+ {
+  "t": 29.86,
+  "sound": "deep-whoosh.mp3",
+  "tag": "higher whoosh",
+  "len": 2.72,
+  "peak_db": -12,
+  "rms_db": null
+ },
+ {
+  "t": 30.33,
+  "sound": "stone-drop.mp3",
+  "tag": "build bricks",
+  "len": 0.42,
+  "peak_db": -5.6168615554325285,
+  "rms_db": null
+ },
+ {
+  "t": 30.46,
+  "sound": "stone-drop.mp3",
+  "tag": "build bricks",
+  "len": 0.44,
+  "peak_db": -6.276728869223987,
+  "rms_db": null
+ },
+ {
+  "t": 30.59,
+  "sound": "stone-drop.mp3",
+  "tag": "build bricks",
+  "len": 0.46,
+  "peak_db": -5.811664131682349,
+  "rms_db": null
+ },
+ {
+  "t": 30.58,
+  "sound": "deep-whoosh.mp3",
+  "tag": "higher whoosh",
+  "len": 2.55,
+  "peak_db": -10,
+  "rms_db": null
+ },
+ {
+  "t": 31.8,
+  "sound": "choir.mp3",
+  "tag": "holy light choir",
+  "len": 6.54,
+  "peak_db": null,
+  "rms_db": -32
+ },
+ {
+  "t": 32.1,
+  "sound": "deep-whoosh.mp3",
+  "tag": "light descends",
+  "len": 3.16,
+  "peak_db": -10,
+  "rms_db": null
+ },
+ {
+  "t": 37.0,
+  "sound": "bass-hit.mp3",
+  "tag": "confuse hit",
+  "len": 0.79,
+  "peak_db": -18,
+  "rms_db": null
+ },
+ {
+  "t": 42.87,
+  "sound": "stone-drop.mp3",
+  "tag": "brick handover",
+  "len": 0.47,
+  "peak_db": -8,
+  "rms_db": null
+ },
+ {
+  "t": 44.62,
+  "sound": "scratch.mp3",
+  "tag": "building stopped scratch",
+  "len": 0.9,
+  "peak_db": -16,
+  "rms_db": null
+ },
+ {
+  "t": 49.32,
+  "sound": "bass-hit.mp3",
+  "tag": "Babel name",
+  "len": 0.79,
+  "peak_db": -17,
+  "rms_db": null
+ },
+ {
+  "t": 56.32,
+  "sound": "sparkle.mp3",
+  "tag": "got one",
+  "len": 1.2,
+  "peak_db": null,
+  "rms_db": -18
+ },
+ {
+  "t": 57.24,
+  "sound": "bass-hit.mp3",
+  "tag": "final Babel",
+  "len": 0.79,
+  "peak_db": -17,
+  "rms_db": null
+ }
+]

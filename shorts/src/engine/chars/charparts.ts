@@ -972,7 +972,7 @@ export function cheeseBasketTex(): PartTex {
     g.beginPath(); g.rect(-0.18, 0.12, 0.36, 0.03); fillInk(g, '#a8703a', 0.008);
   });
 }
-export type PropK = 'staff' | 'spear' | 'shield' | 'sword' | 'sling' | 'slingspin' | 'cheese' | 'stone' | 'stones' | 'jar';
+export type PropK = 'staff' | 'spear' | 'shield' | 'sword' | 'sling' | 'slingspin' | 'cheese' | 'stone' | 'stones' | 'jar' | 'brick';
 /** hand props (anchor = the grip in the fist; y down; drawn upright, the rig keeps them upright) */
 export function propTex(k: PropK): PartTex {
   switch (k) {
@@ -1002,6 +1002,10 @@ export function propTex(k: PropK): PartTex {
       g.beginPath(); g.moveTo(-0.1, 0.0); g.lineTo(0.1, -0.04); g.lineTo(0.1, -0.11); g.lineTo(-0.1, -0.07); g.closePath(); fillInk(g, '#f2c94a', 0.008);
       g.beginPath(); g.moveTo(-0.1, -0.07); g.lineTo(0.1, -0.11); g.lineTo(0.02, -0.15); g.closePath(); fillInk(g, '#f8dc78', 0.007);
       for (const [x, y] of [[-0.04, -0.04], [0.05, -0.07]] as [number, number][]) { g.beginPath(); g.arc(x, y, 0.012, 0, 7); g.fillStyle = '#d8a83a'; g.fill(); } });
+    case 'brick': return mk('p:brick', 0.3, 0.2, 0.15, 0.1, 900, (g) => {   // a mud brick held in the hand
+      g.beginPath(); g.moveTo(-0.1, -0.02); g.lineTo(0.1, -0.02); g.lineTo(0.1, 0.05); g.lineTo(-0.1, 0.05); g.closePath(); fillInk(g, '#b8643a', 0.007);
+      g.beginPath(); g.moveTo(-0.1, -0.02); g.lineTo(-0.06, -0.05); g.lineTo(0.13, -0.05); g.lineTo(0.1, -0.02); g.closePath(); fillInk(g, '#d08050', 0.006);
+      g.fillStyle = 'rgba(80,40,20,.35)'; for (const x of [-0.05, 0.02, 0.07]) { g.beginPath(); g.arc(x, 0.015, 0.007, 0, 7); g.fill(); } });
     case 'stone': return mk('p:stone', 0.12, 0.12, 0.06, 0.07, 900, (g) => { g.beginPath(); ell(g, 0, -0.01, 0.03, 0.024); fillInk(g, '#a09a8c', 0.006); });
     case 'jar': return mk('p:jar', 0.34, 0.42, 0.17, 0.06, 800, (g) => {   // clay water jar carried by the neck
       g.beginPath(); g.moveTo(-0.045, -0.02); g.lineTo(0.045, -0.02); g.lineTo(0.04, 0.04); g.bezierCurveTo(0.15, 0.08, 0.15, 0.3, 0.06, 0.33); g.lineTo(-0.06, 0.33); g.bezierCurveTo(-0.15, 0.3, -0.15, 0.08, -0.04, 0.04); g.closePath(); fillInk(g, '#c0703a', 0.008);
