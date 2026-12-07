@@ -42,10 +42,11 @@ export type Who = 'goldman' | 'woman' | 'man' | 'grandma' | 'youngman' | 'youngw
   | 'nurse' | 'teacher' | 'banker' | 'oldman' | 'paperboy' | 'mechanic' | 'baker'   // + 7 added for the free kit (20 total)
   | 'fe' | 'feold' | 'nanay' | 'lolo' | 'aling' | 'mang'                           // Philippine barrio cast (Fe del Mundo short)
   | 'david' | 'davidarmor' | 'goliath' | 'saul' | 'eliab' | 'jesse' | 'bro2' | 'bro3' | 'bro4' | 'bro5' | 'bro6' | 'bro7'
-  | 'sol1' | 'sol2' | 'sol3' | 'sol4' | 'phil1' | 'phil2';                         // Bible cast (David & Goliath short)
+  | 'sol1' | 'sol2' | 'sol3' | 'sol4' | 'phil1' | 'phil2'                          // Bible cast (David & Goliath short)
+  | 'elijah' | 'baal1' | 'baal2' | 'baal3' | 'baal4' | 'baal5' | 'baal6' | 'ppl1' | 'ppl2' | 'ppl3' | 'ppl4';   // Elijah on Mount Carmel
 export type View = 'front' | 'side' | 'back';
 type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave';
-type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater' | 'salakot' | 'buri' | 'helm' | 'helmet' | 'crown' | 'helmbig';
+type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater' | 'salakot' | 'buri' | 'helm' | 'helmet' | 'crown' | 'helmbig' | 'cone';
 type Outfit = 'suit' | 'vest' | 'overalls' | 'dress' | 'kid' | 'tunic' | 'robe' | 'armor';
 export type Look = {
   skin: string; hair: string; hairStyle: HairStyle; hat?: HatKind; hatCol?: string; hatBand?: string;
@@ -103,6 +104,18 @@ export const LOOKS: Record<Who, Look> = {
   sol4: {skin: '#b98458', hair: '#2a1f1a', hairStyle: 'part', hat: 'helm', hatCol: '#8f969e', hatBand: '#5a5866', outfit: 'tunic', main: '#6b8a4a', second: '#b98458', accent: '#4a2a14', scale: 0.98, shoe: '#4a2a14'},
   phil1: {skin: '#d4a57a', hair: '#3a2a22', hairStyle: 'part', hat: 'helmet', hatCol: '#c8913e', hatBand: '#2f6f73', outfit: 'armor', main: '#b8843a', second: '#2f6f73', accent: '#4a2a14', scale: 1.02, shoe: '#4a2a14'},
   phil2: {skin: '#c99a6e', hair: '#1e1612', hairStyle: 'part', hat: 'helmet', hatCol: '#c8913e', hatBand: '#2f6f73', outfit: 'armor', main: '#b8843a', second: '#2f6f73', accent: '#4a2a14', beard: '#1e1612', scale: 1.0, shoe: '#4a2a14'},
+  // Elijah on Mount Carmel (1 Kings 18): the prophet, Baal's prophets (tall caps), the people of Israel
+  elijah: {skin: '#a0683f', hair: '#d8d2ca', hairStyle: 'wave', outfit: 'robe', main: '#7a5a3a', second: '#e9dcc0', accent: '#4a2a14', beard: '#d8d2ca', scale: 1.04, shoe: '#4a2a14'},
+  baal1: {skin: '#b98458', hair: '#1e1612', hairStyle: 'part', hat: 'cone', hatCol: '#d8a838', hatBand: '#5a1a2a', outfit: 'robe', main: '#8a2a4a', second: '#f2e3c0', accent: '#d8a838', beard: '#1e1612', scale: 1.04, shoe: '#3a2014'},
+  baal2: {skin: '#a8714a', hair: '#1e1612', hairStyle: 'part', hat: 'cone', hatCol: '#d8a838', hatBand: '#5a1a2a', outfit: 'robe', main: '#6a3a8a', second: '#f2e3c0', accent: '#d8a838', scale: 1.0, shoe: '#3a2014'},
+  baal3: {skin: '#c08a5e', hair: '#1e1612', hairStyle: 'part', hat: 'cone', hatCol: '#d8a838', hatBand: '#5a1a2a', outfit: 'robe', main: '#b2391f', second: '#f2e3c0', accent: '#d8a838', beard: '#2a1f1a', scale: 1.06, shoe: '#3a2014'},
+  baal4: {skin: '#9a6640', hair: '#1e1612', hairStyle: 'part', hat: 'cone', hatCol: '#d8a838', hatBand: '#5a1a2a', outfit: 'robe', main: '#7a2a5a', second: '#f2e3c0', accent: '#d8a838', scale: 0.98, shoe: '#3a2014'},
+  baal5: {skin: '#b07a4f', hair: '#1e1612', hairStyle: 'part', hat: 'cone', hatCol: '#d8a838', hatBand: '#5a1a2a', outfit: 'robe', main: '#a8532f', second: '#f2e3c0', accent: '#d8a838', beard: '#1e1612', scale: 1.02, shoe: '#3a2014'},
+  baal6: {skin: '#c99064', hair: '#1e1612', hairStyle: 'part', hat: 'cone', hatCol: '#d8a838', hatBand: '#5a1a2a', outfit: 'robe', main: '#5a2a6a', second: '#f2e3c0', accent: '#d8a838', scale: 0.99, shoe: '#3a2014'},
+  ppl1: {skin: '#a8714a', hair: '#1e1612', hairStyle: 'part', outfit: 'tunic', main: '#6b8a4a', second: '#a8714a', accent: '#5a3a24', beard: '#1e1612', scale: 1.0, shoe: '#4a2a14'},
+  ppl2: {skin: '#c08a5e', hair: '#2a1f1a', hairStyle: 'bun', outfit: 'dress', main: '#3f8a8c', second: '#efe2c8', accent: '#24585c', scale: 0.95, shoe: '#4a2a14'},
+  ppl3: {skin: '#9a6640', hair: '#e6e2dc', hairStyle: 'part', outfit: 'robe', main: '#8a6a48', second: '#efe2c8', accent: '#5a3a24', beard: '#e6e2dc', scale: 0.96, shoe: '#4a2418'},
+  ppl4: {skin: '#b98458', hair: '#1e1612', hairStyle: 'bob', outfit: 'dress', main: '#d0532f', second: '#f4ead6', accent: '#7a2f1c', scale: 0.93, shoe: '#4a2a14'},
 };
 
 // ---------- SHAPE language per character (see review_shape/SHAPE_GUIDE.md) ----------
@@ -155,6 +168,17 @@ export const SHAPES: Record<Who, Shape> = {   // FACES: all heads are balls now 
   sol4:       {w: 1.01, h: 0.98, jaw: 0.04, sq: 2.1, sk: 0.02, lean: -0.01, tilt: 0.03},
   phil1:      {w: 1.02, h: 0.98, jaw: 0.08, sq: 2.3, sk: 0.02, lean: 0.0, tilt: 0.0},
   phil2:      {w: 1.03, h: 0.97, jaw: 0.12, sq: 2.4, sk: -0.02, lean: 0.0, tilt: 0.0},
+  elijah:     {w: 1.0, h: 0.98, jaw: 0.04, sq: 2.2, sk: -0.03, lean: 0.02, tilt: 0.0},         // lean, weathered
+  baal1:      {w: 1.04, h: 0.97, jaw: 0.12, sq: 2.4, sk: 0.02, lean: 0.0, tilt: 0.06},
+  baal2:      {w: 1.0, h: 0.99, jaw: -0.02, sq: 2.1, sk: -0.03, lean: 0.01, tilt: -0.08},
+  baal3:      {w: 1.05, h: 0.97, jaw: 0.14, sq: 2.45, sk: 0.03, lean: -0.01, tilt: 0.04},
+  baal4:      {w: 1.01, h: 0.98, jaw: 0.02, sq: 2.05, sk: 0.02, lean: 0.0, tilt: -0.05},
+  baal5:      {w: 1.03, h: 0.98, jaw: 0.1, sq: 2.35, sk: -0.02, lean: 0.01, tilt: 0.07},
+  baal6:      {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.1, sk: 0.03, lean: 0.0, tilt: -0.04},
+  ppl1:       {w: 1.03, h: 0.98, jaw: 0.1, sq: 2.35, sk: 0.02, lean: 0.0, tilt: 0.0},
+  ppl2:       {w: 1.0, h: 0.98, jaw: -0.04, sq: 2.05, sk: -0.02, lean: 0.01, tilt: 0.0},
+  ppl3:       {w: 1.02, h: 0.96, jaw: 0.08, sq: 2.1, sk: -0.03, lean: 0.03, tilt: 0.0},
+  ppl4:       {w: 1.0, h: 0.99, jaw: -0.05, sq: 2.0, sk: 0.03, lean: 0.0, tilt: 0.0},
 };
 type Pt = [number, number];
 /** filled brush stroke along a quadratic curve p0-c-p1 with width w0 -> wm (middle) -> w1 (pointed or blunt ends) */
@@ -753,6 +777,14 @@ export function hatTex(who: Who, view: View): PartTex | null {
       g.save(); g.beginPath(); C(); g.clip(); g.fillStyle = 'rgba(255,240,190,.35)'; g.beginPath(); g.ellipse(-rx * 0.45, by - 0.08, rx * 0.16, 0.05, 0.3, 0, 7); g.fill();
       g.beginPath(); g.moveTo(-rx * 1.2, by + 0.03); g.quadraticCurveTo(0, by - 0.03, rx * 1.2, by + 0.03); g.lineWidth = 0.014; g.strokeStyle = 'rgba(122,74,26,.7)'; g.stroke(); g.restore();
       g.beginPath(); C(); inkS(g);
+    } else if (L.hat === 'cone') {   // Baal's prophets: tall cone cap with a gold band
+      const C = () => { g.moveTo(-rx * 0.86, by + 0.05); g.quadraticCurveTo(-rx * 0.7, by - 0.12, -rx * 0.2, by - 0.27); g.quadraticCurveTo(0, by - 0.3, rx * 0.2, by - 0.27);
+        g.quadraticCurveTo(rx * 0.7, by - 0.12, rx * 0.86, by + 0.05); g.quadraticCurveTo(0, by + 0.09, -rx * 0.86, by + 0.05); g.closePath(); };
+      inkUnder(g, C, 0.6); g.beginPath(); C(); g.fillStyle = col; g.fill(); celBand(g, C, 0.045, 0.01, '#e8d08a');
+      g.save(); g.beginPath(); C(); g.clip(); g.fillStyle = band; g.fillRect(-rx, by - 0.005, rx * 2, 0.06);
+      g.fillStyle = 'rgba(255,245,200,.3)'; g.beginPath(); g.ellipse(-rx * 0.3, by - 0.14, rx * 0.1, 0.09, 0.35, 0, 7); g.fill(); g.restore();
+      g.beginPath(); C(); inkS(g);
+      for (const x of [-0.45, 0, 0.45]) { g.beginPath(); g.arc(x * rx, by + 0.025, 0.013, 0, 7); fillInk(g, col, 0.005); }
     } else if (L.hat === 'crown') {   // King Saul: gold band with points and jewels
       const C = () => { g.moveTo(-rx * 0.9, by + 0.05); g.lineTo(-rx * 0.92, by - 0.05); for (let i = 0; i < 5; i++) { const x0 = -rx * 0.92 + i * rx * 0.368; g.lineTo(x0 + rx * 0.184, by - 0.13); g.lineTo(x0 + rx * 0.368, by - 0.05); }
         g.lineTo(rx * 0.9, by + 0.05); g.quadraticCurveTo(0, by + 0.08, -rx * 0.9, by + 0.05); g.closePath(); };
@@ -940,7 +972,7 @@ export function cheeseBasketTex(): PartTex {
     g.beginPath(); g.rect(-0.18, 0.12, 0.36, 0.03); fillInk(g, '#a8703a', 0.008);
   });
 }
-export type PropK = 'staff' | 'spear' | 'shield' | 'sword' | 'sling' | 'slingspin' | 'cheese' | 'stone' | 'stones';
+export type PropK = 'staff' | 'spear' | 'shield' | 'sword' | 'sling' | 'slingspin' | 'cheese' | 'stone' | 'stones' | 'jar';
 /** hand props (anchor = the grip in the fist; y down; drawn upright, the rig keeps them upright) */
 export function propTex(k: PropK): PartTex {
   switch (k) {
@@ -971,6 +1003,11 @@ export function propTex(k: PropK): PartTex {
       g.beginPath(); g.moveTo(-0.1, -0.07); g.lineTo(0.1, -0.11); g.lineTo(0.02, -0.15); g.closePath(); fillInk(g, '#f8dc78', 0.007);
       for (const [x, y] of [[-0.04, -0.04], [0.05, -0.07]] as [number, number][]) { g.beginPath(); g.arc(x, y, 0.012, 0, 7); g.fillStyle = '#d8a83a'; g.fill(); } });
     case 'stone': return mk('p:stone', 0.12, 0.12, 0.06, 0.07, 900, (g) => { g.beginPath(); ell(g, 0, -0.01, 0.03, 0.024); fillInk(g, '#a09a8c', 0.006); });
+    case 'jar': return mk('p:jar', 0.34, 0.42, 0.17, 0.06, 800, (g) => {   // clay water jar carried by the neck
+      g.beginPath(); g.moveTo(-0.045, -0.02); g.lineTo(0.045, -0.02); g.lineTo(0.04, 0.04); g.bezierCurveTo(0.15, 0.08, 0.15, 0.3, 0.06, 0.33); g.lineTo(-0.06, 0.33); g.bezierCurveTo(-0.15, 0.3, -0.15, 0.08, -0.04, 0.04); g.closePath(); fillInk(g, '#c0703a', 0.008);
+      g.beginPath(); g.moveTo(-0.11, 0.14); g.quadraticCurveTo(0, 0.16, 0.11, 0.14); g.lineWidth = 0.012; g.strokeStyle = '#8a4a22'; g.stroke();
+      g.beginPath(); ell(g, -0.05, 0.12, 0.02, 0.06, 0.2); g.fillStyle = 'rgba(255,230,190,.35)'; g.fill();
+      g.beginPath(); ell(g, 0, -0.02, 0.05, 0.012); fillInk(g, '#3a5a8a', 0.005); });
     case 'stones': return mk('p:stones', 0.22, 0.14, 0.11, 0.07, 900, (g) => { for (const x of [-0.06, -0.03, 0, 0.03, 0.06]) { g.beginPath(); ell(g, x, -0.015 + Math.abs(x) * 0.3, 0.022, 0.018); fillInk(g, x === 0 ? '#b0aa9c' : '#a09a8c', 0.005); } });
   }
 }

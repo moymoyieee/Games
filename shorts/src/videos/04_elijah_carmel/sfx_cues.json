@@ -1,0 +1,322 @@
+[
+ {
+  "t": 0.0,
+  "sound": "wind.mp3",
+  "tag": "mountain wind",
+  "len": 57.42,
+  "peak_db": null,
+  "rms_db": -42
+ },
+ {
+  "t": 45.9,
+  "sound": "fire-crackle.mp3",
+  "tag": "fire crackle",
+  "len": 8.42,
+  "peak_db": null,
+  "rms_db": -39
+ },
+ {
+  "t": 58.08,
+  "sound": "rain.mp3",
+  "tag": "rain",
+  "len": 5.68,
+  "peak_db": null,
+  "rms_db": -39
+ },
+ {
+  "t": 1.44,
+  "sound": "bass-hit.mp3",
+  "tag": "450 vs one",
+  "len": 0.79,
+  "peak_db": -18,
+  "rms_db": null
+ },
+ {
+  "t": 3.22,
+  "sound": "deep-whoosh.mp3",
+  "tag": "fire from heaven whoosh",
+  "len": 3.16,
+  "peak_db": -12,
+  "rms_db": null
+ },
+ {
+  "t": 6.87,
+  "sound": "crow.mp3",
+  "tag": "dry crow",
+  "len": 1.4,
+  "peak_db": -11,
+  "rms_db": null
+ },
+ {
+  "t": 14.6,
+  "sound": "moo.mp3",
+  "tag": "bull moo",
+  "len": 2.97,
+  "peak_db": -21,
+  "rms_db": null
+ },
+ {
+  "t": 24.98,
+  "sound": "chant-hey.mp3",
+  "tag": "prophets chant",
+  "len": 1.48,
+  "peak_db": -11.131294915330894,
+  "rms_db": null
+ },
+ {
+  "t": 25.6,
+  "sound": "chant-hey.mp3",
+  "tag": "prophets chant",
+  "len": 1.48,
+  "peak_db": -10.17264914866885,
+  "rms_db": null
+ },
+ {
+  "t": 26.22,
+  "sound": "chant-hey.mp3",
+  "tag": "prophets chant",
+  "len": 1.55,
+  "peak_db": -12.912984315149156,
+  "rms_db": null
+ },
+ {
+  "t": 27.31,
+  "sound": "crow.mp3",
+  "tag": "nothing crow",
+  "len": 1.6,
+  "peak_db": -11,
+  "rms_db": null
+ },
+ {
+  "t": 32.96,
+  "sound": "stomp.mp3",
+  "tag": "dance stomp",
+  "len": 0.77,
+  "peak_db": -14.053076340589229,
+  "rms_db": null
+ },
+ {
+  "t": 33.06,
+  "sound": "chant-hey.mp3",
+  "tag": "dance chant",
+  "len": 1.56,
+  "peak_db": -19.59279285665351,
+  "rms_db": null
+ },
+ {
+  "t": 33.38,
+  "sound": "stomp.mp3",
+  "tag": "dance stomp",
+  "len": 0.93,
+  "peak_db": -14.278176436215698,
+  "rms_db": null
+ },
+ {
+  "t": 33.8,
+  "sound": "stomp.mp3",
+  "tag": "dance stomp",
+  "len": 0.77,
+  "peak_db": -15.161552901966669,
+  "rms_db": null
+ },
+ {
+  "t": 33.9,
+  "sound": "chant-hey.mp3",
+  "tag": "dance chant",
+  "len": 1.44,
+  "peak_db": -20.521187362925886,
+  "rms_db": null
+ },
+ {
+  "t": 34.22,
+  "sound": "stomp.mp3",
+  "tag": "dance stomp",
+  "len": 0.9,
+  "peak_db": -14.14764243860165,
+  "rms_db": null
+ },
+ {
+  "t": 34.64,
+  "sound": "stomp.mp3",
+  "tag": "dance stomp",
+  "len": 0.89,
+  "peak_db": -13.385785765827155,
+  "rms_db": null
+ },
+ {
+  "t": 34.74,
+  "sound": "chant-hey.mp3",
+  "tag": "dance chant",
+  "len": 1.42,
+  "peak_db": -18.052736673522226,
+  "rms_db": null
+ },
+ {
+  "t": 35.06,
+  "sound": "stomp.mp3",
+  "tag": "dance stomp",
+  "len": 0.83,
+  "peak_db": -13.11556603314975,
+  "rms_db": null
+ },
+ {
+  "t": 37.88,
+  "sound": "stone-drop.mp3",
+  "tag": "altar stones",
+  "len": 0.42,
+  "peak_db": -10.385661456398623,
+  "rms_db": null
+ },
+ {
+  "t": 38.03,
+  "sound": "stone-drop.mp3",
+  "tag": "altar stones",
+  "len": 0.41,
+  "peak_db": -8.928074176679274,
+  "rms_db": null
+ },
+ {
+  "t": 38.17,
+  "sound": "stone-drop.mp3",
+  "tag": "altar stones",
+  "len": 0.5,
+  "peak_db": -8.318774967270564,
+  "rms_db": null
+ },
+ {
+  "t": 38.32,
+  "sound": "stone-drop.mp3",
+  "tag": "altar stones",
+  "len": 0.52,
+  "peak_db": -9.916430195832849,
+  "rms_db": null
+ },
+ {
+  "t": 38.47,
+  "sound": "stone-drop.mp3",
+  "tag": "altar stones",
+  "len": 0.54,
+  "peak_db": -10.562894271377953,
+  "rms_db": null
+ },
+ {
+  "t": 38.61,
+  "sound": "stone-drop.mp3",
+  "tag": "altar stones",
+  "len": 0.46,
+  "peak_db": -10.095922697691613,
+  "rms_db": null
+ },
+ {
+  "t": 38.76,
+  "sound": "stone-drop.mp3",
+  "tag": "altar stones",
+  "len": 0.45,
+  "peak_db": -10.98985064187693,
+  "rms_db": null
+ },
+ {
+  "t": 38.9,
+  "sound": "stone-drop.mp3",
+  "tag": "altar stones",
+  "len": 0.5,
+  "peak_db": -9.986309415116406,
+  "rms_db": null
+ },
+ {
+  "t": 39.05,
+  "sound": "stone-drop.mp3",
+  "tag": "altar stones",
+  "len": 0.47,
+  "peak_db": -8.544445776058787,
+  "rms_db": null
+ },
+ {
+  "t": 39.2,
+  "sound": "water-pour.mp3",
+  "tag": "water pour 1",
+  "len": 2.0,
+  "peak_db": -7,
+  "rms_db": null
+ },
+ {
+  "t": 40.06,
+  "sound": "water-pour.mp3",
+  "tag": "water pour 2",
+  "len": 2.2,
+  "peak_db": -4,
+  "rms_db": null
+ },
+ {
+  "t": 42.64,
+  "sound": "splash.mp3",
+  "tag": "trench full splash",
+  "len": 1.4,
+  "peak_db": -7,
+  "rms_db": null
+ },
+ {
+  "t": 45.9,
+  "sound": "fire-whoosh.mp3",
+  "tag": "fire falls",
+  "len": 3.86,
+  "peak_db": -19,
+  "rms_db": null
+ },
+ {
+  "t": 46.05,
+  "sound": "bass-hit.mp3",
+  "tag": "fire impact",
+  "len": 0.79,
+  "peak_db": -19,
+  "rms_db": null
+ },
+ {
+  "t": 46.4,
+  "sound": "gasp.mp3",
+  "tag": "people gasp",
+  "len": 1.49,
+  "peak_db": -25,
+  "rms_db": null
+ },
+ {
+  "t": 51.72,
+  "sound": "crowd-cheer.mp3",
+  "tag": "the LORD he is God",
+  "len": 3.7,
+  "peak_db": -22,
+  "rms_db": null
+ },
+ {
+  "t": 53.78,
+  "sound": "sparkle.mp3",
+  "tag": "tiny cloud",
+  "len": 1.8,
+  "peak_db": -9,
+  "rms_db": null
+ },
+ {
+  "t": 57.07,
+  "sound": "thunder.mp3",
+  "tag": "thunder",
+  "len": 3.5,
+  "peak_db": -16,
+  "rms_db": null
+ },
+ {
+  "t": 58.88,
+  "sound": "crowd-cheer.mp3",
+  "tag": "rain joy",
+  "len": 3.7,
+  "peak_db": -17,
+  "rms_db": null
+ },
+ {
+  "t": 63.34,
+  "sound": "bass-hit.mp3",
+  "tag": "game over hit",
+  "len": 0.79,
+  "peak_db": -17,
+  "rms_db": null
+ }
+]

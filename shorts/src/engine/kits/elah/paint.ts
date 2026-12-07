@@ -47,15 +47,16 @@ export const rug = () => once('rug', () => { const [c, g] = cv(512, 320);
   return tex(c); });
 
 // ---------- sky ----------
-export type SkyK = 'day' | 'morning' | 'evening' | 'night';
+export type SkyK = 'day' | 'morning' | 'evening' | 'night' | 'drought' | 'noon' | 'storm';
 const SKIES: Record<SkyK, [string, string, string, number]> = {
   day: ['#4f8fd6', '#9cc8ee', '#f4e6c4', 0], morning: ['#7fa8dc', '#f6c8a0', '#fbe8c0', 0],
   evening: ['#3a3f86', '#d0607a', '#f6a860', 0], night: ['#0a0f2e', '#1b2a5c', '#3a4a78', 1300],
+  drought: ['#c8a868', '#f0d8a0', '#f8ecc8', 0], noon: ['#6aa0d8', '#c8e0f4', '#fff4d8', 0], storm: ['#3a4250', '#6a7484', '#9aa2ae', 0],
 };
 export const skyTex = (k: SkyK) => once('sky' + k, () => { const [top, mid, bot, stars] = SKIES[k], [c, g] = cv(2048, 1024), rnd = R(55);
   const gr = g.createLinearGradient(0, 0, 0, 1024); gr.addColorStop(0, top); gr.addColorStop(0.42, mid); gr.addColorStop(0.5, bot); gr.addColorStop(1, bot); g.fillStyle = gr; g.fillRect(0, 0, 2048, 1024);
   for (let i = 0; i < stars; i++) { const y = rnd() * 460; g.fillStyle = `rgba(255,250,230,${0.4 + rnd() * 0.6})`; g.beginPath(); g.arc(rnd() * 2048, y, 0.8 + rnd() * 1.6, 0, 7); g.fill(); }
-  if (k !== 'night') { g.fillStyle = 'rgba(255,255,255,.55)'; for (let i = 0; i < 9; i++) { const x = rnd() * 2048, y = 150 + rnd() * 230, w = 60 + rnd() * 90; for (let j = 0; j < 5; j++) { g.beginPath(); ell(g, x + j * w * 0.35, y - Math.sin(j / 4 * Math.PI) * 14, w * 0.3, 18); g.fill(); } } }
+  if (k !== 'night' && k !== 'drought') { g.fillStyle = k === 'storm' ? 'rgba(60,66,80,.7)' : 'rgba(255,255,255,.55)'; for (let i = 0; i < 9; i++) { const x = rnd() * 2048, y = 150 + rnd() * 230, w = 60 + rnd() * 90; for (let j = 0; j < 5; j++) { g.beginPath(); ell(g, x + j * w * 0.35, y - Math.sin(j / 4 * Math.PI) * 14, w * 0.3, 18); g.fill(); } } }
   return tex(c); });
 export const glow = (col = '255,190,110') => once('gl' + col, () => { const [c, g] = cv(128, 128), gr = g.createRadialGradient(64, 64, 0, 64, 64, 64);
   gr.addColorStop(0, `rgba(${col},1)`); gr.addColorStop(0.35, `rgba(${col},.45)`); gr.addColorStop(1, `rgba(${col},0)`); g.fillStyle = gr; g.fillRect(0, 0, 128, 128); return tex(c); });
