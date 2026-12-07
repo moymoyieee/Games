@@ -4,17 +4,20 @@
 // Limbs use an ink layer + fill layer per segment (all inks below all fills) so joints read as one continuous stroke.
 import React from 'react';
 import * as THREE from 'three';
-import {CART_K, SK, LOOKS, FACE, skinOf, Who, View, Expr, Vis, HandK, EXPR, PartTex, InkFill, limbTex, handTex, footTex, bodyTex, headTex, hatTex, eyesTex, browsTex, mouthTex, accTex, basketTex, sweatTex} from './charparts';
+import {CART_K, SK, LOOKS, FACE, skinOf, Who, View, Expr, Vis, HandK, EXPR, PartTex, InkFill, limbTex, handTex, footTex, bodyTex, headTex, hatTex, eyesTex, browsTex, mouthTex, accTex, basketTex, sweatTex, cheeseBasketTex, propTex, type PropK} from './charparts';
 
 type V3 = [number, number, number];
 export type ActName = 'idle' | 'walk' | 'talk' | 'push' | 'point' | 'cross' | 'flex' | 'shrug' | 'slump' | 'bounce' | 'cheer' | 'tired' | 'tiredWalk'
-  | 'wink' | 'lookSide' | 'think' | 'present' | 'proud' | 'eureka' | 'pull' | 'wave' | 'cradle' | 'reach' | 'laugh';
+  | 'wink' | 'lookSide' | 'think' | 'present' | 'proud' | 'eureka' | 'pull' | 'wave' | 'cradle' | 'reach' | 'laugh'
+  | 'run' | 'sling' | 'throw' | 'wobble' | 'hide' | 'eat' | 'shout' | 'hold';   // David & Goliath
 export type PersonP = {
   who: Who; p: V3; act?: ActName; expr?: Expr;
   from?: {act: ActName; expr?: Expr}; k?: number;     // cross-fade from a previous action (k: 0 = from, 1 = act)
   lf?: number;                                         // frames since `act` started (pop-in gestures)
   talk?: boolean; view?: View | 'auto'; dir?: 1 | -1; look?: number; turn?: number; pace?: number; seed?: number;
   basket?: boolean; sweat?: boolean; pointUp?: boolean;
+  /** basket contents ('cheese' = cheeses + bread) / props in the right and left hand / tip the whole figure over (rad, + = falls forward) */
+  basketK?: 'fruit' | 'cheese'; propR?: PropK; propL?: PropK; tip?: number;
   /** seated on a chair (front: thighs foreshortened; side: thighs forward), hip at ~0.5 m */
   sit?: boolean;
   /** background extra (culled far from camera) / sitting inside a car (checker: exempt from person-car overlap) */
@@ -246,6 +249,26 @@ const ACTS: Record<ActName, (c: Ctx) => Pose> = {
   laugh: (c) => { const p = idle(c), b = pos(Math.sin(c.f * 0.9 + c.s)), e = sm(c.lf / 5);
     p.y = 0.012 * b * e; p.sh = 0.02 * b * e; p.hd = -0.08 * e + 0.04 * b; p.aL = blendArm(p.aL, armIK(-0.02, 0.12, 1), e); p.aR = blendArm(p.aR, [0.6 + 0.1 * b, 1.2, 0], e); p.hR = 'open'; return p; },
   wave: (c) => { const p = idle(c), e = backOut(c.lf / 8); p.aR = blendArm(p.aR, [2.3, 0.35 + 0.4 * Math.sin(c.f * 0.55), 0], e); p.hR = 'open'; p.hd = 0.05; return p; },
+  /** sprint: long strides, strong forward lean, pumping arms */
+  run: (c) => { const p = walk(c, 1.45, c.pace * 1.75); if (c.view === 'side') { p.lean = 0.22; p.aR[1] += 0.5; p.aL[1] += 0.5; } p.y *= 1.6; return p; },
+  /** sling wind-up: right arm high, circling (the 'slingspin' prop spins with the frame) */
+  sling: (c) => { const p = idle(c), e = backOut(c.lf / 7), w = Math.sin(c.f * 0.9);
+    p.aR = blendArm(p.aR, [2.7 + 0.12 * w, 0.25, 0], e); p.aL = blendArm(p.aL, [0.55, 0.5, 0], e); p.hL = 'open'; p.tilt = 0.06 * e; p.lean = c.view === 'side' ? -0.06 : 0; p.brow = 0.01; return p; },
+  /** release: the arm snaps forward-down, body follows through */
+  throw: (c) => { const p = idle(c), e = backOut(c.lf / 4);
+    p.aR = blendArm([2.7, 0.25, 0], [1.25, 0.05, 0], e); p.aL = [0.5, 0.4, 0]; p.hR = 'open'; p.lean = c.view === 'side' ? 0.18 * e : 0; p.tilt = -0.05 * e; return p; },
+  /** stuck in armour that is too big: sways, arms stiff out to the sides */
+  wobble: (c) => { const p = idle(c), w = Math.sin(c.f * 0.32 + c.s);
+    p.tilt = 0.16 * w; p.x = 0.03 * w; p.aL = [0.75 + 0.1 * w, 0.1, 0]; p.aR = [0.75 - 0.1 * w, 0.1, 0]; p.hL = p.hR = 'open'; p.lL = [0.05, 0, 0, 0.12 * pos(w)]; p.lR = [0.05, 0, 0, 0.12 * pos(-w)]; p.sweat = 1; return p; },
+  /** crouched behind a shield, peeking */
+  hide: (c) => { const p = idle(c); p.tsy = 0.9; p.hy = -0.03; p.sh = -0.02; p.aL = armIK(0.1, 0.24, 1); p.aR = armIK(0.06, 0.12, 1); p.lL = [0.1, 0, 0, 0.35]; p.lR = [0.1, 0, 0, 0.35]; p.y = -0.02; p.lookY = 0.01; return p; },
+  /** one hand to the mouth (bite of cheese) */
+  eat: (c) => { const p = idle(c), e = sm(c.lf / 8), ch = pos(Math.sin(c.f * 0.6)); p.aR = blendArm(p.aR, armIK(0.06, SK.NECK + SK.HC - SK.RY * 0.55 - 0.02 * ch, 1), e); p.hd = 0.05; return p; },
+  /** big-chested taunt: both fists up and out */
+  shout: (c) => { const p = idle(c), e = backOut(c.lf / 8), b = pos(Math.sin(c.f * 0.35 + c.s));
+    p.aL = blendArm(p.aL, [1.6 + 0.15 * b, 1.4, 0], e); p.aR = blendArm(p.aR, [1.6 + 0.15 * (1 - b), 1.4, 0], e); p.tsy = 1.04; p.hd = -0.06; p.lL = [0.12, 0, 0, 0]; p.lR = [0.12, 0, 0, 0]; p.y = 0.01 * b; return p; },
+  /** both arms at rest, the right forearm a little forward (holding a spear / staff upright) */
+  hold: (c) => { const p = idle(c); p.aR = [0.22, 0.7, 0]; p.aL = [0.2, 0.55, 0]; return p; },
 };
 function blendArm(a: Arm, b: Arm, k: number): Arm { return [lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k)]; }
 
@@ -395,7 +418,7 @@ export const Character: React.FC<{c: PersonP; f: number; cam: THREE.Vector3; vel
         <group position={[0, -SK.S, 0]} rotation={[0, 0, -s * (l[0] + l[1]) + s * l[2]]}><IF t={foot} far={far} z={0.0002} /></group>
       </group>
     </group>);
-  const arm = (a: Arm, s: number, x: number, z: number, far: boolean, st: number, hand: HandK, basket: boolean) => {
+  const arm = (a: Arm, s: number, x: number, z: number, far: boolean, st: number, hand: HandK, basket: boolean, prop?: PropK) => {
     const ht = handTex(hand, big, skinOf(c.who)), comp = -(torsoRot + s * (a[0] + a[1] + a[2]));
     return (
       <group position={[x, SK.SY * p.tsy + p.sh, z]} rotation={[0, 0, s * a[0]]}>
@@ -404,7 +427,8 @@ export const Character: React.FC<{c: PersonP; f: number; cam: THREE.Vector3; vel
           <IF t={fa} sy={st} far={far} />
           <group position={[0, -SK.FA * st, 0]} rotation={[0, 0, s * a[2]]}>
             <IF t={ht} far={far} z={0.0004} />
-            {basket && <group rotation={[0, 0, comp + p.swing]}><Part p={basketTex()} z={-0.0012} far={far} /></group>}
+            {basket && <group rotation={[0, 0, comp + p.swing]}><Part p={c.basketK === 'cheese' ? cheeseBasketTex() : basketTex()} z={-0.0012} far={far} /></group>}
+            {prop && <group rotation={[0, 0, comp + (prop === 'slingspin' ? f * 0.85 : 0)]}><Part p={propTex(prop)} z={prop === 'shield' ? 0.004 : -0.0012} far={far} /></group>}
           </group>
         </group>
       </group>);
@@ -416,14 +440,14 @@ export const Character: React.FC<{c: PersonP; f: number; cam: THREE.Vector3; vel
   return (
     <group position={c.p} rotation={[0, yaw, 0]}>
       <mesh geometry={blobGeo} material={blobMat} rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.006, 0]} scale={[0.27 * S, 0.15 * S, 1]} />
-      <group scale={[dir * S / Math.sqrt(p.sq), S * p.sq, S]}>
+      <group rotation={[0, 0, -dir * (c.tip ?? 0)]}><group scale={[dir * S / Math.sqrt(p.sq), S * p.sq, S]}>
         <group position={[0, hipY, 0]}>
           {leg(p.lL, sg, hipx[0], Z.lL, side)}
           {leg(p.lR, 1, hipx[1], Z.lR, false)}
           <group position={[p.x, 0, 0]} rotation={[0, 0, torsoRot]}>
             <Part p={bodyTex(c.who, view)} z={Z.body} sy={p.tsy} />
-            {arm(p.aL, sg, shx[0], Z.aL, side, p.stL, p.hL, false)}
-            {arm(p.aR, 1, shx[1], Z.aR, false, p.stR, p.hR, !!c.basket)}
+            {arm(p.aL, sg, shx[0], Z.aL, side, p.stL, p.hL, false, c.propL)}
+            {arm(p.aR, 1, shx[1], Z.aR, false, p.stR, p.hR, !!c.basket, c.propR)}
             <group position={[0, SK.NECK * p.tsy + p.sh * 0.6 + p.hy, Z.head]} rotation={[0, 0, p.hd]}>
               <group position={[0, SK.HC * hk, 0]}>
                 <Part p={headTex(c.who, view)} />
@@ -440,7 +464,7 @@ export const Character: React.FC<{c: PersonP; f: number; cam: THREE.Vector3; vel
             </group>
           </group>
         </group>
-      </group>
+      </group></group>
     </group>
   );
 };
