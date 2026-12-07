@@ -5,7 +5,7 @@ import type {Tod} from '../../engine/look/look';
 import {Sky, Ground, GrassPatch, Hill, Rock, Bush, Terebinth, Camp, Tent, Brook, FiveStones, TallyPost, SpearRack, StoneHouse, StoneFence, CheeseTable,
   Pavilion, Animal, Dust, Bonk, Beam, Glow, FlyingStone, Moon} from '../../engine/kits/elah/elah';
 import {HX, SX, GOL_HEAD, STONES, TABLE, TALLY, RACK, PILE, type Stage} from './stage';
-export const AUDIO: {voice: string | null; bed: string | null} = {voice: '03_david_goliath/voice.wav', bed: null};
+export const AUDIO: {voice: string | null; bed: string | null} = {voice: '03_david_goliath/voice.wav', bed: '03_david_goliath/sfx.wav'};
 export const useSetData = () => null;
 type P = {d: unknown; f: number; st: Stage; cam: THREE.Vector3; vel: (THREE.Vector3 | null)[]; tod: Tod};
 
