@@ -17,6 +17,8 @@ import {AUDIO, SetBefore, SetAfter, useSetData} from '@story/set';
 import * as STORY_SET from '@story/set';
 /** optional 2D story overlay (story set.tsx may export Overlay): text cards above the picture, below the captions */
 const OVERLAY = (STORY_SET as any).Overlay as React.FC<{f: number; width: number; height: number}> | undefined;
+/** subtitles are OFF by default (the user's choice); a story turns them on only with `export const CAPTIONS = true` in set.tsx */
+const SHOW_CAPTIONS = (STORY_SET as any).CAPTIONS === true;
 export {TOTAL};
 
 const Rig: React.FC<{c: Cam}> = ({c}) => { const {camera} = useThree(); camera.layers.enableAll(); applyCam(camera as THREE.PerspectiveCamera, c); return null; };   // characters live on a separate layer (NOINK)
@@ -72,7 +74,7 @@ export const Video: React.FC = () => {
       </ThreeCanvas>
       {fl > 0 && <AbsoluteFill style={{backgroundColor: '#fff', opacity: fl}} />}
       {OVERLAY && <OVERLAY f={fr} width={width} height={height} />}
-      <Caption f={fr} width={width} height={height} />
+      {SHOW_CAPTIONS && <Caption f={fr} width={width} height={height} />}
     </AbsoluteFill>
   );
 };
