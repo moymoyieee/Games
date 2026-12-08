@@ -44,10 +44,11 @@ export type Who = 'goldman' | 'woman' | 'man' | 'grandma' | 'youngman' | 'youngw
   | 'david' | 'davidarmor' | 'goliath' | 'saul' | 'eliab' | 'jesse' | 'bro2' | 'bro3' | 'bro4' | 'bro5' | 'bro6' | 'bro7'
   | 'sol1' | 'sol2' | 'sol3' | 'sol4' | 'phil1' | 'phil2'                          // Bible cast (David & Goliath short)
   | 'elijah' | 'baal1' | 'baal2' | 'baal3' | 'baal4' | 'baal5' | 'baal6' | 'ppl1' | 'ppl2' | 'ppl3' | 'ppl4'   // Elijah on Mount Carmel
-  | 'samson' | 'samsonbald' | 'samsonblind' | 'samsongrow' | 'delilah' | 'lord1' | 'lord2' | 'lord3';   // Samson and the pillars
+  | 'samson' | 'samsonbald' | 'samsonblind' | 'samsongrow' | 'delilah' | 'lord1' | 'lord2' | 'lord3'   // Samson and the pillars
+  | 'jochebed' | 'miriam' | 'pharaoh' | 'princess' | 'maid1' | 'maid2' | 'guard1' | 'guard2' | 'moses';   // Baby Moses
 export type View = 'front' | 'side' | 'back';
 type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave' | 'locks' | 'bald';
-type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater' | 'salakot' | 'buri' | 'helm' | 'helmet' | 'crown' | 'helmbig' | 'cone';
+type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater' | 'salakot' | 'buri' | 'helm' | 'helmet' | 'crown' | 'helmbig' | 'cone' | 'nemes';
 type Outfit = 'suit' | 'vest' | 'overalls' | 'dress' | 'kid' | 'tunic' | 'robe' | 'armor';
 export type Look = {
   skin: string; hair: string; hairStyle: HairStyle; hat?: HatKind; hatCol?: string; hatBand?: string;
@@ -126,6 +127,15 @@ export const LOOKS: Record<Who, Look> = {
   lord1: {skin: '#d4a57a', hair: '#3a2a22', hairStyle: 'part', hat: 'crown', hatCol: '#e8b83a', hatBand: '#2f6f73', outfit: 'robe', main: '#2f6f73', second: '#f2e3c0', accent: '#e8b83a', beard: '#3a2a22', scale: 1.04, shoe: '#4a2418'},
   lord2: {skin: '#c99a6e', hair: '#1e1612', hairStyle: 'part', hat: 'crown', hatCol: '#e8b83a', hatBand: '#a8332a', outfit: 'robe', main: '#6a3a8a', second: '#f2e3c0', accent: '#e8b83a', scale: 1.0, shoe: '#4a2418'},
   lord3: {skin: '#d8b08a', hair: '#d8d2ca', hairStyle: 'part', hat: 'crown', hatCol: '#e8b83a', hatBand: '#2f6f73', outfit: 'robe', main: '#a8332a', second: '#f2e3c0', accent: '#e8b83a', beard: '#d8d2ca', scale: 0.98, shoe: '#4a2418'},
+  jochebed: {skin: '#b07a4e', hair: '#2a1a14', hairStyle: 'bun', outfit: 'dress', main: '#7a5a8a', second: '#e9dcc0', accent: '#5a3a24', scale: 0.96, shoe: '#4a2a14'},
+  miriam: {skin: '#b88252', hair: '#2a1a14', hairStyle: 'bob', outfit: 'dress', main: '#c8783a', second: '#f2e3c0', accent: '#7a3b22', scale: 0.74, headK: 1.06, shoe: '#4a2a14'},
+  pharaoh: {skin: '#b07a50', hair: '#1e1612', hairStyle: 'slick', hat: 'nemes', hatCol: '#e8b83a', hatBand: '#2f5aa8', outfit: 'robe', main: '#f4ead6', second: '#e8b83a', accent: '#2f5aa8', scale: 1.08, shoe: '#c8913e'},
+  princess: {skin: '#b88a5e', hair: '#141018', hairStyle: 'bob', outfit: 'dress', main: '#f6f0e2', second: '#e8b83a', accent: '#2f7a8c', lace: true, scale: 0.98, shoe: '#c8913e'},
+  maid1: {skin: '#a87048', hair: '#141018', hairStyle: 'bob', outfit: 'dress', main: '#e9e0c8', second: '#f6f0e2', accent: '#3f8a8c', scale: 0.92, shoe: '#8a6a48'},
+  maid2: {skin: '#9a6440', hair: '#141018', hairStyle: 'bun', outfit: 'dress', main: '#e9e0c8', second: '#f6f0e2', accent: '#c8783a', scale: 0.9, shoe: '#8a6a48'},
+  guard1: {skin: '#a8714a', hair: '#141018', hairStyle: 'slick', outfit: 'tunic', main: '#f2ead6', second: '#e8b83a', accent: '#2f5aa8', scale: 1.02, shoe: '#6b4a2a'},
+  guard2: {skin: '#9a6440', hair: '#141018', hairStyle: 'part', outfit: 'tunic', main: '#f2ead6', second: '#e8b83a', accent: '#a8332a', scale: 1.0, shoe: '#6b4a2a'},
+  moses: {skin: '#b07a4e', hair: '#2a1a14', hairStyle: 'kid', outfit: 'tunic', main: '#f6f0e2', second: '#e8b83a', accent: '#2f5aa8', scale: 0.7, headK: 1.08, shoe: '#c8913e'},
 };
 
 // ---------- SHAPE language per character (see review_shape/SHAPE_GUIDE.md) ----------
@@ -197,6 +207,15 @@ export const SHAPES: Record<Who, Shape> = {   // FACES: all heads are balls now 
   lord1:      {w: 1.03, h: 0.98, jaw: 0.08, sq: 2.3, sk: 0.02, lean: 0.0, tilt: 0.03},
   lord2:      {w: 1.04, h: 0.96, jaw: 0.04, sq: 2.2, sk: -0.02, lean: 0.0, tilt: -0.03},
   lord3:      {w: 0.98, h: 1.0, jaw: 0.06, sq: 2.2, sk: 0.0, lean: 0.02, tilt: 0.02},
+  jochebed:   {w: 0.98, h: 1.0, jaw: 0.0, sq: 2.1, sk: 0.02, lean: 0.01, tilt: 0.0},
+  miriam:     {w: 1.02, h: 0.97, jaw: -0.04, sq: 2.0, sk: 0.03, lean: 0.0, tilt: 0.0},
+  pharaoh:    {w: 1.02, h: 0.99, jaw: 0.1, sq: 2.3, sk: -0.02, lean: -0.01, tilt: 0.0},
+  princess:   {w: 0.98, h: 1.0, jaw: -0.03, sq: 2.0, sk: 0.02, lean: 0.0, tilt: 0.0},
+  maid1:      {w: 1.0, h: 0.98, jaw: -0.02, sq: 2.0, sk: -0.02, lean: 0.0, tilt: 0.0},
+  maid2:      {w: 1.0, h: 0.98, jaw: -0.02, sq: 2.0, sk: 0.02, lean: 0.0, tilt: 0.0},
+  guard1:     {w: 1.03, h: 0.97, jaw: 0.08, sq: 2.3, sk: 0.02, lean: 0.0, tilt: 0.0},
+  guard2:     {w: 1.03, h: 0.97, jaw: 0.1, sq: 2.3, sk: -0.02, lean: 0.0, tilt: 0.0},
+  moses:      {w: 1.02, h: 0.97, jaw: 0.0, sq: 2.0, sk: 0.03, lean: 0.0, tilt: 0.0},
 };
 type Pt = [number, number];
 /** filled brush stroke along a quadratic curve p0-c-p1 with width w0 -> wm (middle) -> w1 (pointed or blunt ends) */
@@ -809,6 +828,15 @@ export function hatTex(who: Who, view: View): PartTex | null {
       g.fillStyle = 'rgba(255,245,200,.3)'; g.beginPath(); g.ellipse(-rx * 0.3, by - 0.14, rx * 0.1, 0.09, 0.35, 0, 7); g.fill(); g.restore();
       g.beginPath(); C(); inkS(g);
       for (const x of [-0.45, 0, 0.45]) { g.beginPath(); g.arc(x * rx, by + 0.025, 0.013, 0, 7); fillInk(g, col, 0.005); }
+    } else if (L.hat === 'nemes') {   // Pharaoh: striped head-cloth falling in two lappets to the shoulders, cobra at the brow
+      const C = () => { g.moveTo(-rx * 0.98, by + 0.04); g.quadraticCurveTo(-rx * 1.0, by - 0.2, 0, by - 0.22); g.quadraticCurveTo(rx * 1.0, by - 0.2, rx * 0.98, by + 0.04);
+        g.lineTo(rx * 1.3, ry * 0.68); g.lineTo(rx * 0.9, ry * 0.7); g.lineTo(rx * 0.86, by + 0.12); g.quadraticCurveTo(0, by + 0.04, -rx * 0.86, by + 0.12);
+        g.lineTo(-rx * 0.9, ry * 0.7); g.lineTo(-rx * 1.3, ry * 0.68); g.closePath(); };
+      inkUnder(g, C, 0.6); g.beginPath(); C(); g.fillStyle = col; g.fill();
+      g.save(); g.beginPath(); C(); g.clip(); g.fillStyle = band; for (let y = by - 0.2; y < ry * 0.75; y += 0.05) g.fillRect(-rx * 1.4, y, rx * 2.8, 0.022); g.restore();
+      celBand(g, C, 0.04, 0.0, '#e8d08a'); g.beginPath(); C(); inkS(g);
+      g.beginPath(); g.moveTo(-rx * 0.9, by + 0.1); g.quadraticCurveTo(0, by + 0.02, rx * 0.9, by + 0.1); g.lineWidth = 0.022; g.strokeStyle = col; g.stroke();
+      g.beginPath(); g.moveTo(-0.012, by + 0.06); g.quadraticCurveTo(-0.03, by - 0.02, 0, by - 0.05); g.quadraticCurveTo(0.03, by - 0.02, 0.012, by + 0.06); g.closePath(); fillInk(g, '#d8a838', 0.005);
     } else if (L.hat === 'crown') {   // King Saul: gold band with points and jewels
       const C = () => { g.moveTo(-rx * 0.9, by + 0.05); g.lineTo(-rx * 0.92, by - 0.05); for (let i = 0; i < 5; i++) { const x0 = -rx * 0.92 + i * rx * 0.368; g.lineTo(x0 + rx * 0.184, by - 0.13); g.lineTo(x0 + rx * 0.368, by - 0.05); }
         g.lineTo(rx * 0.9, by + 0.05); g.quadraticCurveTo(0, by + 0.08, -rx * 0.9, by + 0.05); g.closePath(); };
@@ -998,7 +1026,7 @@ export function cheeseBasketTex(): PartTex {
     g.beginPath(); g.rect(-0.18, 0.12, 0.36, 0.03); fillInk(g, '#a8703a', 0.008);
   });
 }
-export type PropK = 'staff' | 'spear' | 'shield' | 'sword' | 'sling' | 'slingspin' | 'cheese' | 'stone' | 'stones' | 'jar' | 'brick';
+export type PropK = 'staff' | 'spear' | 'shield' | 'sword' | 'sling' | 'slingspin' | 'cheese' | 'stone' | 'stones' | 'jar' | 'brick' | 'baby';
 /** hand props (anchor = the grip in the fist; y down; drawn upright, the rig keeps them upright) */
 export function propTex(k: PropK): PartTex {
   switch (k) {
@@ -1032,6 +1060,13 @@ export function propTex(k: PropK): PartTex {
       g.beginPath(); g.moveTo(-0.1, -0.02); g.lineTo(0.1, -0.02); g.lineTo(0.1, 0.05); g.lineTo(-0.1, 0.05); g.closePath(); fillInk(g, '#b8643a', 0.007);
       g.beginPath(); g.moveTo(-0.1, -0.02); g.lineTo(-0.06, -0.05); g.lineTo(0.13, -0.05); g.lineTo(0.1, -0.02); g.closePath(); fillInk(g, '#d08050', 0.006);
       g.fillStyle = 'rgba(80,40,20,.35)'; for (const x of [-0.05, 0.02, 0.07]) { g.beginPath(); g.arc(x, 0.015, 0.007, 0, 7); g.fill(); } });
+    case 'baby': return mk('p:baby', 0.44, 0.3, 0.22, 0.1, 900, (g) => {   // swaddled baby held in the arms (head to the right)
+      g.beginPath(); ell(g, -0.02, 0.03, 0.12, 0.065); fillInk(g, '#a8d0e8', 0.008);
+      g.lineWidth = 0.005; g.strokeStyle = 'rgba(36,23,38,.35)'; for (const x of [-0.12, -0.06, 0.0]) { g.beginPath(); g.moveTo(x, -0.035); g.quadraticCurveTo(x + 0.03, 0.03, x, 0.1); g.stroke(); }
+      g.beginPath(); g.arc(0.12, 0.0, 0.062, 0, 7); fillInk(g, '#b07a4e', 0.008);
+      g.beginPath(); g.arc(0.105, -0.008, 0.008, 0, 7); g.arc(0.14, -0.008, 0.008, 0, 7); g.fillStyle = INK; g.fill();
+      g.beginPath(); g.arc(0.123, 0.02, 0.012, 0.2, Math.PI - 0.2); g.lineWidth = 0.005; g.strokeStyle = INK; g.stroke();
+      g.beginPath(); g.arc(0.12, -0.03, 0.068, Math.PI * 1.1, Math.PI * 1.9); g.lineWidth = 0.02; g.strokeStyle = '#f2ead6'; g.stroke(); });
     case 'stone': return mk('p:stone', 0.12, 0.12, 0.06, 0.07, 900, (g) => { g.beginPath(); ell(g, 0, -0.01, 0.03, 0.024); fillInk(g, '#a09a8c', 0.006); });
     case 'jar': return mk('p:jar', 0.34, 0.42, 0.17, 0.06, 800, (g) => {   // clay water jar carried by the neck
       g.beginPath(); g.moveTo(-0.045, -0.02); g.lineTo(0.045, -0.02); g.lineTo(0.04, 0.04); g.bezierCurveTo(0.15, 0.08, 0.15, 0.3, 0.06, 0.33); g.lineTo(-0.06, 0.33); g.bezierCurveTo(-0.15, 0.3, -0.15, 0.08, -0.04, 0.04); g.closePath(); fillInk(g, '#c0703a', 0.008);
