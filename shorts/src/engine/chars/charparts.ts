@@ -43,9 +43,10 @@ export type Who = 'goldman' | 'woman' | 'man' | 'grandma' | 'youngman' | 'youngw
   | 'fe' | 'feold' | 'nanay' | 'lolo' | 'aling' | 'mang'                           // Philippine barrio cast (Fe del Mundo short)
   | 'david' | 'davidarmor' | 'goliath' | 'saul' | 'eliab' | 'jesse' | 'bro2' | 'bro3' | 'bro4' | 'bro5' | 'bro6' | 'bro7'
   | 'sol1' | 'sol2' | 'sol3' | 'sol4' | 'phil1' | 'phil2'                          // Bible cast (David & Goliath short)
-  | 'elijah' | 'baal1' | 'baal2' | 'baal3' | 'baal4' | 'baal5' | 'baal6' | 'ppl1' | 'ppl2' | 'ppl3' | 'ppl4';   // Elijah on Mount Carmel
+  | 'elijah' | 'baal1' | 'baal2' | 'baal3' | 'baal4' | 'baal5' | 'baal6' | 'ppl1' | 'ppl2' | 'ppl3' | 'ppl4'   // Elijah on Mount Carmel
+  | 'samson' | 'samsonbald' | 'samsonblind' | 'samsongrow' | 'delilah' | 'lord1' | 'lord2' | 'lord3';   // Samson and the pillars
 export type View = 'front' | 'side' | 'back';
-type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave';
+type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave' | 'locks' | 'bald';
 type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater' | 'salakot' | 'buri' | 'helm' | 'helmet' | 'crown' | 'helmbig' | 'cone';
 type Outfit = 'suit' | 'vest' | 'overalls' | 'dress' | 'kid' | 'tunic' | 'robe' | 'armor';
 export type Look = {
@@ -54,6 +55,7 @@ export type Look = {
   glasses?: boolean; mustache?: boolean; bigArms?: boolean; scale?: number; headK?: number; wide?: number; shoe?: string;
   coat?: boolean; skirt?: string; skirtStripe?: string; noTie?: boolean;   // doctor's coat over the dress / patadyong skirt / camisa without bow tie
   beard?: string;                                                          // full beard (colour) drawn with the face layers
+  blind?: string;                                                          // cloth band over the eyes (colour)
 };
 // 1930s Oklahoma cast, palette kept to the set's oranges / teals / creams
 export const LOOKS: Record<Who, Look> = {
@@ -116,6 +118,14 @@ export const LOOKS: Record<Who, Look> = {
   ppl2: {skin: '#c08a5e', hair: '#2a1f1a', hairStyle: 'bun', outfit: 'dress', main: '#3f8a8c', second: '#efe2c8', accent: '#24585c', scale: 0.95, shoe: '#4a2a14'},
   ppl3: {skin: '#9a6640', hair: '#e6e2dc', hairStyle: 'part', outfit: 'robe', main: '#8a6a48', second: '#efe2c8', accent: '#5a3a24', beard: '#e6e2dc', scale: 0.96, shoe: '#4a2418'},
   ppl4: {skin: '#b98458', hair: '#1e1612', hairStyle: 'bob', outfit: 'dress', main: '#d0532f', second: '#f4ead6', accent: '#7a2f1c', scale: 0.93, shoe: '#4a2a14'},
+  samson: {skin: '#a8714a', hair: '#1e1612', hairStyle: 'locks', outfit: 'tunic', main: '#c87a3a', second: '#e9dcc0', accent: '#6b3a22', beard: '#1e1612', bigArms: true, wide: 1.12, scale: 1.12, shoe: '#4a2a14'},
+  samsonbald: {skin: '#a8714a', hair: '#1e1612', hairStyle: 'bald', outfit: 'tunic', main: '#c87a3a', second: '#e9dcc0', accent: '#6b3a22', beard: '#1e1612', bigArms: true, wide: 1.12, scale: 1.12, shoe: '#4a2a14'},
+  samsonblind: {skin: '#a8714a', hair: '#1e1612', hairStyle: 'bald', outfit: 'tunic', main: '#8a7a64', second: '#c8bca4', accent: '#5a4a3a', beard: '#1e1612', blind: '#e9dcc0', bigArms: true, wide: 1.12, scale: 1.12, shoe: '#4a2a14'},
+  samsongrow: {skin: '#a8714a', hair: '#1e1612', hairStyle: 'kid', outfit: 'tunic', main: '#8a7a64', second: '#c8bca4', accent: '#5a4a3a', beard: '#1e1612', blind: '#e9dcc0', bigArms: true, wide: 1.12, scale: 1.12, shoe: '#4a2a14'},
+  delilah: {skin: '#c08a5e', hair: '#2a1612', hairStyle: 'wave', outfit: 'dress', main: '#8a3a7a', second: '#f2e3c0', accent: '#e8b83a', scale: 0.96, shoe: '#4a2418'},
+  lord1: {skin: '#d4a57a', hair: '#3a2a22', hairStyle: 'part', hat: 'crown', hatCol: '#e8b83a', hatBand: '#2f6f73', outfit: 'robe', main: '#2f6f73', second: '#f2e3c0', accent: '#e8b83a', beard: '#3a2a22', scale: 1.04, shoe: '#4a2418'},
+  lord2: {skin: '#c99a6e', hair: '#1e1612', hairStyle: 'part', hat: 'crown', hatCol: '#e8b83a', hatBand: '#a8332a', outfit: 'robe', main: '#6a3a8a', second: '#f2e3c0', accent: '#e8b83a', scale: 1.0, shoe: '#4a2418'},
+  lord3: {skin: '#d8b08a', hair: '#d8d2ca', hairStyle: 'part', hat: 'crown', hatCol: '#e8b83a', hatBand: '#2f6f73', outfit: 'robe', main: '#a8332a', second: '#f2e3c0', accent: '#e8b83a', beard: '#d8d2ca', scale: 0.98, shoe: '#4a2418'},
 };
 
 // ---------- SHAPE language per character (see review_shape/SHAPE_GUIDE.md) ----------
@@ -179,6 +189,14 @@ export const SHAPES: Record<Who, Shape> = {   // FACES: all heads are balls now 
   ppl2:       {w: 1.0, h: 0.98, jaw: -0.04, sq: 2.05, sk: -0.02, lean: 0.01, tilt: 0.0},
   ppl3:       {w: 1.02, h: 0.96, jaw: 0.08, sq: 2.1, sk: -0.03, lean: 0.03, tilt: 0.0},
   ppl4:       {w: 1.0, h: 0.99, jaw: -0.05, sq: 2.0, sk: 0.03, lean: 0.0, tilt: 0.0},
+  samson:     {w: 1.06, h: 0.97, jaw: 0.16, sq: 2.5, sk: 0.0, lean: 0.0, tilt: 0.0},
+  samsonbald: {w: 1.06, h: 0.97, jaw: 0.16, sq: 2.5, sk: 0.0, lean: 0.0, tilt: 0.0},
+  samsonblind: {w: 1.06, h: 0.97, jaw: 0.16, sq: 2.5, sk: 0.0, lean: 0.0, tilt: 0.0},
+  samsongrow: {w: 1.06, h: 0.97, jaw: 0.16, sq: 2.5, sk: 0.0, lean: 0.0, tilt: 0.0},
+  delilah:    {w: 0.98, h: 1.0, jaw: -0.04, sq: 2.0, sk: 0.02, lean: 0.0, tilt: 0.0},
+  lord1:      {w: 1.03, h: 0.98, jaw: 0.08, sq: 2.3, sk: 0.02, lean: 0.0, tilt: 0.03},
+  lord2:      {w: 1.04, h: 0.96, jaw: 0.04, sq: 2.2, sk: -0.02, lean: 0.0, tilt: -0.03},
+  lord3:      {w: 0.98, h: 1.0, jaw: 0.06, sq: 2.2, sk: 0.0, lean: 0.02, tilt: 0.02},
 };
 type Pt = [number, number];
 /** filled brush stroke along a quadratic curve p0-c-p1 with width w0 -> wm (middle) -> w1 (pointed or blunt ends) */
@@ -607,6 +625,7 @@ export function bodyTex(who: Who, view: View): PartTex {
 // ---------- head (anchor = head centre); hair painted into the head texture ----------
 function hairFront(g: G, L: Look, rx: number, ry: number) {
   const st = L.hairStyle, col = L.hair;
+  if (st === 'bald') { g.beginPath(); g.ellipse(-rx * 0.3, -ry * 0.62, rx * 0.22, ry * 0.1, -0.4, 0, 7); g.fillStyle = 'rgba(255,255,255,.28)'; g.fill(); return; }
   g.beginPath(); hairFront2(g, L, rx, ry); g.fillStyle = col; g.fill();
   const P = () => hairFront2(g, L, rx, ry);
   celBand(g, P, 0.03, 0.02, '#c9bccc'); g.beginPath(); P(); inkS(g);
@@ -615,14 +634,14 @@ function hairFront(g: G, L: Look, rx: number, ry: number) {
   const SC = 'rgba(36,23,38,.55)';   // SHAPE: strands are tapered brush strokes that follow the swoop
   if (st === 'part' || st === 'slick' || st === 'kid') { brush(g, [-rx * 0.26, -ry * 0.86], [rx * 0.25, -ry * 0.82], [rx * 0.62, -ry * 0.48], 0.002, 0.009, 0.001, SC); brush(g, [-rx * 0.05, -ry * 1.0], [rx * 0.5, -ry * 0.92], [rx * 0.86, -ry * 0.55], 0.002, 0.007, 0.001, SC); }
   if (st === 'slick') { g.beginPath(); g.moveTo(-rx * 0.5, -ry * 0.85); g.quadraticCurveTo(0, -ry * 1.05, rx * 0.5, -ry * 0.88); g.lineWidth = 0.012; g.strokeStyle = 'rgba(255,255,255,.35)'; g.stroke(); }
-  if (st === 'bob' || st === 'wave' || st === 'bun') { brush(g, [rx * 0.22, -ry * 0.82], [-rx * 0.35, -ry * 0.75], [-rx * 0.85, -ry * 0.2], 0.002, 0.008, 0.001, SC); brush(g, [rx * 0.32, -ry * 0.8], [rx * 0.8, -ry * 0.7], [rx * 0.98, -ry * 0.15], 0.002, 0.007, 0.001, SC); }
-  if (st === 'wave') { g.lineWidth = 0.007; for (const s of [-1, 1]) { g.beginPath(); g.moveTo(s * rx * 1.05, -ry * 0.1); g.quadraticCurveTo(s * rx * 0.92, ry * 0.05, s * rx * 1.08, ry * 0.2); g.quadraticCurveTo(s * rx * 1.2, ry * 0.32, s * rx * 1.0, ry * 0.45); g.stroke(); } }
+  if (st === 'bob' || st === 'wave' || st === 'locks' || st === 'bun') { brush(g, [rx * 0.22, -ry * 0.82], [-rx * 0.35, -ry * 0.75], [-rx * 0.85, -ry * 0.2], 0.002, 0.008, 0.001, SC); brush(g, [rx * 0.32, -ry * 0.8], [rx * 0.8, -ry * 0.7], [rx * 0.98, -ry * 0.15], 0.002, 0.007, 0.001, SC); }
+  if (st === 'wave' || st === 'locks') { g.lineWidth = 0.007; for (const s of [-1, 1]) { g.beginPath(); g.moveTo(s * rx * 1.05, -ry * 0.1); g.quadraticCurveTo(s * rx * 0.92, ry * 0.05, s * rx * 1.08, ry * 0.2); g.quadraticCurveTo(s * rx * 1.2, ry * 0.32, s * rx * 1.0, ry * 0.45); g.stroke(); } }
   if (st === 'kid') { for (const [x, a] of [[-0.3, -0.5], [0.0, 0], [0.32, 0.5]]) { g.save(); g.translate(rx * x, -ry * 1.04); g.rotate(a); g.beginPath(); g.moveTo(-0.025, 0.02); g.lineTo(0.0, -0.05); g.lineTo(0.025, 0.02); g.closePath(); fillInk(g, col, 0.009); g.restore(); } }
 }
 // path-only twin of hairFront (for the cel band + outline)
 function hairFront2(g: G, L: Look, rx: number, ry: number) {
   const st = L.hairStyle;
-  if (st === 'bob' || st === 'wave') {
+  if (st === 'bob' || st === 'wave' || st === 'locks') {
     g.moveTo(-rx * 1.14, ry * 0.5); g.quadraticCurveTo(-rx * 1.24, -ry * 0.2, -rx * 1.06, -ry * 0.25);
     g.ellipse(0, -ry * 0.1, rx * 1.08, ry * 1.02, 0, Math.PI * 1.03, Math.PI * 1.97);
     g.quadraticCurveTo(rx * 1.24, -ry * 0.2, rx * 1.14, ry * 0.5); g.lineTo(rx * 1.24, ry * 0.66); g.quadraticCurveTo(rx * 0.98, ry * 0.6, rx * 0.8, ry * 0.46);
@@ -650,16 +669,17 @@ function hairFront2(g: G, L: Look, rx: number, ry: number) {
 }
 /** side view: hair covers top + back (face points +x); back view: hair covers everything but the nape */
 function hairSideBack(g: G, L: Look, rx: number, ry: number, view: View) {
+  if (L.hairStyle === 'bald') return;
   const P = () => {
     if (view === 'back') {
-      if (L.hairStyle === 'bob' || L.hairStyle === 'wave') { g.moveTo(-rx * 1.14, ry * 0.5); g.ellipse(0, -ry * 0.08, rx * 1.12, ry * 1.04, 0, Math.PI * 0.85, Math.PI * 2.15); g.lineTo(rx * 0.5, ry * 0.42); g.lineTo(0, ry * 0.56); g.lineTo(-rx * 0.5, ry * 0.42); g.closePath(); }
+      if (L.hairStyle === 'bob' || L.hairStyle === 'wave' || L.hairStyle === 'locks') { g.moveTo(-rx * 1.14, ry * 0.5); g.ellipse(0, -ry * 0.08, rx * 1.12, ry * 1.04, 0, Math.PI * 0.85, Math.PI * 2.15); g.lineTo(rx * 0.5, ry * 0.42); g.lineTo(0, ry * 0.56); g.lineTo(-rx * 0.5, ry * 0.42); g.closePath(); }
       else { // FACES: RC back of head = white ball under a dark hair CAP: lower edge at ear height with a pointed nape, crown whorl
         const lo = L.hat ? 0.36 : 0.4;   // rounded hairline below the equator, short point at the nape (no up-notch -> no "mask")
         g.moveTo(-rx * 1.0, ry * lo); g.ellipse(0, -ry * 0.04, rx * 1.04, ry * 1.0, 0, Math.PI * 0.97, Math.PI * 2.03);
         g.quadraticCurveTo(rx * 0.6, ry * (lo + 0.24), rx * 0.12, ry * (lo + 0.3)); g.lineTo(0, ry * (lo + 0.38)); g.lineTo(-rx * 0.12, ry * (lo + 0.3));
         g.quadraticCurveTo(-rx * 0.6, ry * (lo + 0.24), -rx * 1.0, ry * lo); }
     } else {
-      const long = L.hairStyle === 'bob' || L.hairStyle === 'wave';
+      const long = L.hairStyle === 'bob' || L.hairStyle === 'wave' || L.hairStyle === 'locks';
       g.moveTo(rx * 0.55, -ry * 0.82);
       g.quadraticCurveTo(rx * 0.1, -ry * 0.45, -rx * 0.12, -ry * 0.2);
       g.quadraticCurveTo(-rx * 0.3, long ? ry * 0.3 : ry * 0.05, long ? -rx * 0.3 : -rx * 0.45, long ? ry * 0.7 : ry * 0.6);
@@ -681,6 +701,10 @@ export function headTex(who: Who, view: View): PartTex {
     // hair behind the head (bun, bob volume)
     if (L.hairStyle === 'bun') { const bx = view === 'side' ? -rx * 0.75 : 0, by = view === 'side' ? -ry * 0.75 : -ry * 1.02; g.beginPath(); g.arc(bx, by, 0.075 * k, 0, 7); fillInk(g, L.hair);
       g.beginPath(); g.arc(bx, by, 0.045 * k, 0.5, 2.6); g.lineWidth = 0.005; g.strokeStyle = 'rgba(36,23,38,.5)'; g.stroke(); }
+    if (L.hairStyle === 'locks') { const xs = view === 'front' ? [-1.12, -1.02, -0.9, 0.9, 1.02, 1.12, 0.78] : view === 'side' ? [-1.05, -0.92, -0.8, -0.68, -0.55, -0.42, -0.3] : [-0.9, -0.6, -0.3, 0, 0.3, 0.6, 0.9];
+      xs.forEach((x, i) => { const x0 = rx * x, y0 = -ry * 0.2, y1 = ry * (1.2 + (i % 2) * 0.12);
+        g.beginPath(); g.moveTo(x0 - 0.018, y0); g.quadraticCurveTo(x0 + (x < 0 ? -0.02 : 0.02), (y0 + y1) / 2, x0 - 0.012, y1); g.lineTo(x0 + 0.012, y1); g.quadraticCurveTo(x0 + (x < 0 ? 0.0 : 0.04), (y0 + y1) / 2, x0 + 0.018, y0); g.closePath(); fillInk(g, L.hair, 0.007);
+        g.lineWidth = 0.004; g.strokeStyle = 'rgba(255,255,255,.25)'; for (let t = 0.2; t < 1; t += 0.2) { const y = y0 + (y1 - y0) * t; g.beginPath(); g.moveTo(x0 - 0.012, y - 0.008); g.lineTo(x0 + 0.012, y + 0.008); g.stroke(); } }); }
     const hp = headPts(who, view, rx, ry), P = () => poly(g, hp);
     inkUnder(g, P);
     g.beginPath(); P(); g.fillStyle = skinOf(who); g.fill();   // FACES: near-white ball for everybody (or the story's SKIN)
@@ -689,7 +713,7 @@ export function headTex(who: Who, view: View): PartTex {
     if (view === 'front') hairFront(g, L, rx, ry);
     else hairSideBack(g, L, rx, ry, view);
     if (view === 'side') { g.beginPath(); ell(g, -rx * 0.18, ry * 0.12, 0.03 * k, 0.042 * k); fillInk(g, L.skin, 0.009); g.beginPath(); g.arc(-rx * 0.18, ry * 0.12, 0.016 * k, -1.2, 1.2); g.lineWidth = 0.005; g.stroke(); }
-    if (view === 'back' && L.hairStyle !== 'bob' && L.hairStyle !== 'wave') for (const sx of [-1, 1]) { g.beginPath(); ell(g, sx * rx * 1.0, ry * 0.12, 0.028 * k, 0.04 * k); fillInk(g, skinOf(who), 0.009); }   // FACES: ears = "back of the head" cue
+    if (view === 'back' && L.hairStyle !== 'bob' && L.hairStyle !== 'wave' && L.hairStyle !== 'locks') for (const sx of [-1, 1]) { g.beginPath(); ell(g, sx * rx * 1.0, ry * 0.12, 0.028 * k, 0.04 * k); fillInk(g, skinOf(who), 0.009); }   // FACES: ears = "back of the head" cue
     if (view === 'back') { g.beginPath(); g.moveTo(-0.05, ry * 0.86); g.quadraticCurveTo(0, ry * 0.68, 0.05, ry * 0.75); g.lineWidth = 0.005; g.strokeStyle = 'rgba(36,23,38,.4)'; g.stroke(); }
   });
 }
@@ -923,6 +947,8 @@ export function accTex(who: Who): PartTex {
       g.lineWidth = 0.004; g.strokeStyle = 'rgba(255,255,255,.18)'; for (const x of [-0.14, -0.06, 0.03, 0.11]) { g.beginPath(); g.moveTo(x, 0.2); g.quadraticCurveTo(x + 0.01, 0.26, x - 0.005, 0.3); g.stroke(); }
       const M = () => { g.moveTo(0, 0.06); g.bezierCurveTo(-0.03, 0.04, -0.09, 0.05, -0.1, 0.1); g.quadraticCurveTo(-0.05, 0.085, 0, 0.09); g.quadraticCurveTo(0.05, 0.085, 0.1, 0.1); g.bezierCurveTo(0.09, 0.05, 0.03, 0.04, 0, 0.06); g.closePath(); };
       g.beginPath(); M(); fillInk(g, L.beard, 0.006); }
+    if (L.blind) { const B = () => { g.moveTo(-0.262, -0.05); g.quadraticCurveTo(0, -0.075, 0.262, -0.05); g.lineTo(0.262, 0.045); g.quadraticCurveTo(0, 0.02, -0.262, 0.045); g.closePath(); };
+      g.beginPath(); B(); fillInk(g, L.blind, 0.008); g.lineWidth = 0.004; g.strokeStyle = 'rgba(36,23,38,.3)'; g.beginPath(); g.moveTo(-0.24, -0.01); g.quadraticCurveTo(0, -0.035, 0.24, -0.01); g.stroke(); }
     g.fillStyle = 'rgba(232,110,100,.14)'; for (const s of [-1, 1]) { g.beginPath(); ell(g, s * 0.128, 0.058, 0.03, 0.018); g.fill(); }
     if (L.mustache) { const P = () => { g.moveTo(0, 0.045); g.bezierCurveTo(-0.02, 0.03, -0.065, 0.03, -0.07, 0.065); g.quadraticCurveTo(-0.035, 0.062, 0, 0.07); g.quadraticCurveTo(0.035, 0.062, 0.07, 0.065); g.bezierCurveTo(0.065, 0.03, 0.02, 0.03, 0, 0.045); g.closePath(); };
       g.beginPath(); P(); fillInk(g, L.hair === '#dedbe4' ? '#bfbac6' : L.hair, 0.007); }

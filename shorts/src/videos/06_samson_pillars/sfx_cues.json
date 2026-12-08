@@ -1,0 +1,266 @@
+[
+ {
+  "t": 0.0,
+  "sound": "wind.mp3",
+  "tag": "day wind",
+  "len": 33.12,
+  "peak_db": null,
+  "rms_db": -42
+ },
+ {
+  "t": 33.12,
+  "sound": "fire-crackle.mp3",
+  "tag": "night lamp",
+  "len": 8.12,
+  "peak_db": null,
+  "rms_db": -38
+ },
+ {
+  "t": 41.24,
+  "sound": "grind.mp3",
+  "tag": "mill grind",
+  "len": 5.9,
+  "peak_db": null,
+  "rms_db": -32
+ },
+ {
+  "t": 47.14,
+  "sound": "murmur.mp3",
+  "tag": "feast crowd",
+  "len": 10.26,
+  "peak_db": null,
+  "rms_db": -34
+ },
+ {
+  "t": 60.5,
+  "sound": "wind.mp3",
+  "tag": "ruins wind",
+  "len": 3.08,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 0.34,
+  "sound": "bass-hit.mp3",
+  "tag": "strongest hit",
+  "len": 0.79,
+  "peak_db": -16,
+  "rms_db": null
+ },
+ {
+  "t": 2.76,
+  "sound": "scissors.mp3",
+  "tag": "hook snip",
+  "len": 1.0,
+  "peak_db": 0,
+  "rms_db": null
+ },
+ {
+  "t": 4.76,
+  "sound": "roar.mp3",
+  "tag": "lion roar",
+  "len": 3.81,
+  "peak_db": -17,
+  "rms_db": null
+ },
+ {
+  "t": 5.78,
+  "sound": "stone-drop.mp3",
+  "tag": "lion thrown",
+  "len": 0.59,
+  "peak_db": -6,
+  "rms_db": null
+ },
+ {
+  "t": 11.76,
+  "sound": "sparkle.mp3",
+  "tag": "belonged to God",
+  "len": 1.6,
+  "peak_db": null,
+  "rms_db": -18
+ },
+ {
+  "t": 16.6,
+  "sound": "stone-drop.mp3",
+  "tag": "silver bags",
+  "len": 0.34,
+  "peak_db": -2,
+  "rms_db": null
+ },
+ {
+  "t": 16.7,
+  "sound": "sparkle.mp3",
+  "tag": "silver glint",
+  "len": 1.0,
+  "peak_db": null,
+  "rms_db": -26
+ },
+ {
+  "t": 27.3,
+  "sound": "snap.mp3",
+  "tag": "snap",
+  "len": 1.07,
+  "peak_db": -6,
+  "rms_db": null
+ },
+ {
+  "t": 27.86,
+  "sound": "snap.mp3",
+  "tag": "snap",
+  "len": 1.05,
+  "peak_db": -6,
+  "rms_db": null
+ },
+ {
+  "t": 28.42,
+  "sound": "snap.mp3",
+  "tag": "snap",
+  "len": 0.98,
+  "peak_db": -6,
+  "rms_db": null
+ },
+ {
+  "t": 27.5,
+  "sound": "gasp.mp3",
+  "tag": "soldiers gasp",
+  "len": 1.49,
+  "peak_db": -14,
+  "rms_db": null
+ },
+ {
+  "t": 34.76,
+  "sound": "scissors.mp3",
+  "tag": "shave snip",
+  "len": 2.65,
+  "peak_db": -7,
+  "rms_db": null
+ },
+ {
+  "t": 36.34,
+  "sound": "steps.mp3",
+  "tag": "soldiers rush",
+  "len": 1.6,
+  "peak_db": null,
+  "rms_db": -30
+ },
+ {
+  "t": 40.34,
+  "sound": "deep-whoosh.mp3",
+  "tag": "strength gone",
+  "len": 3.94,
+  "peak_db": -24,
+  "rms_db": null
+ },
+ {
+  "t": 46.06,
+  "sound": "sparkle.mp3",
+  "tag": "hair grows",
+  "len": 1.6,
+  "peak_db": null,
+  "rms_db": -18
+ },
+ {
+  "t": 49.94,
+  "sound": "laugh.mp3",
+  "tag": "crowd laughs",
+  "len": 4.57,
+  "peak_db": -14,
+  "rms_db": null
+ },
+ {
+  "t": 50.98,
+  "sound": "laugh.mp3",
+  "tag": "laugh 2",
+  "len": 4.81,
+  "peak_db": -23,
+  "rms_db": null
+ },
+ {
+  "t": 54.74,
+  "sound": "deep-whoosh.mp3",
+  "tag": "strengthen",
+  "len": 3.16,
+  "peak_db": -9,
+  "rms_db": null
+ },
+ {
+  "t": 57.1,
+  "sound": "rumble.mp3",
+  "tag": "collapse rumble",
+  "len": 4.4,
+  "peak_db": -16,
+  "rms_db": null
+ },
+ {
+  "t": 59.04,
+  "sound": "bass-hit.mp3",
+  "tag": "temple falls",
+  "len": 0.79,
+  "peak_db": -15,
+  "rms_db": null
+ },
+ {
+  "t": 59.14,
+  "sound": "stone-drop.mp3",
+  "tag": "debris",
+  "len": 0.55,
+  "peak_db": -8.60304978970068,
+  "rms_db": null
+ },
+ {
+  "t": 59.32,
+  "sound": "stone-drop.mp3",
+  "tag": "debris",
+  "len": 0.55,
+  "peak_db": -9.446018968435371,
+  "rms_db": null
+ },
+ {
+  "t": 59.5,
+  "sound": "stone-drop.mp3",
+  "tag": "debris",
+  "len": 0.65,
+  "peak_db": -7.62106938244014,
+  "rms_db": null
+ },
+ {
+  "t": 59.68,
+  "sound": "stone-drop.mp3",
+  "tag": "debris",
+  "len": 0.5,
+  "peak_db": -9.727988387524483,
+  "rms_db": null
+ },
+ {
+  "t": 59.86,
+  "sound": "stone-drop.mp3",
+  "tag": "debris",
+  "len": 0.47,
+  "peak_db": -9.874358990890464,
+  "rms_db": null
+ },
+ {
+  "t": 60.04,
+  "sound": "stone-drop.mp3",
+  "tag": "debris",
+  "len": 0.53,
+  "peak_db": -8.038232399398478,
+  "rms_db": null
+ },
+ {
+  "t": 63.56,
+  "sound": "sparkle.mp3",
+  "tag": "God not finished",
+  "len": 1.6,
+  "peak_db": null,
+  "rms_db": -18
+ },
+ {
+  "t": 62.38,
+  "sound": "bass-hit.mp3",
+  "tag": "haircut button",
+  "len": 0.79,
+  "peak_db": -16,
+  "rms_db": null
+ }
+]
