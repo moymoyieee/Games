@@ -1,0 +1,234 @@
+[
+ {
+  "t": 0.0,
+  "sound": "wind.mp3",
+  "tag": "dry wind hook",
+  "len": 5.62,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 20.44,
+  "sound": "wind.mp3",
+  "tag": "dry wind pigs",
+  "len": 5.7,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 27.5,
+  "sound": "wind.mp3",
+  "tag": "dry wind think",
+  "len": 5.94,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 33.88,
+  "sound": "wind.mp3",
+  "tag": "dry wind plan",
+  "len": 5.21,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 4.82,
+  "sound": "birds.mp3",
+  "tag": "farm birds",
+  "len": 9.46,
+  "peak_db": null,
+  "rms_db": -47
+ },
+ {
+  "t": 14.28,
+  "sound": "murmur.mp3",
+  "tag": "party crowd",
+  "len": 3.04,
+  "peak_db": null,
+  "rms_db": -39
+ },
+ {
+  "t": 18.64,
+  "sound": "wind.mp3",
+  "tag": "famine wind",
+  "len": 1.8,
+  "peak_db": null,
+  "rms_db": -41
+ },
+ {
+  "t": 39.12,
+  "sound": "birds.mp3",
+  "tag": "farm birds 2",
+  "len": 8.89,
+  "peak_db": null,
+  "rms_db": -44
+ },
+ {
+  "t": 50.64,
+  "sound": "murmur.mp3",
+  "tag": "feast crowd",
+  "len": 8.43,
+  "peak_db": null,
+  "rms_db": -39
+ },
+ {
+  "t": 2.38,
+  "sound": "pig1.mp3",
+  "tag": "pig",
+  "len": 2.61,
+  "peak_db": -18,
+  "rms_db": null
+ },
+ {
+  "t": 3.6,
+  "sound": "pig2.mp3",
+  "tag": "pig",
+  "len": 1.05,
+  "peak_db": -17,
+  "rms_db": null
+ },
+ {
+  "t": 21.42,
+  "sound": "pig3.mp3",
+  "tag": "pig",
+  "len": 1.4,
+  "peak_db": -17,
+  "rms_db": null
+ },
+ {
+  "t": 24.84,
+  "sound": "pig1.mp3",
+  "tag": "pig",
+  "len": 2.6,
+  "peak_db": -21,
+  "rms_db": null
+ },
+ {
+  "t": 28.36,
+  "sound": "pig2.mp3",
+  "tag": "pig",
+  "len": 1.07,
+  "peak_db": -22,
+  "rms_db": null
+ },
+ {
+  "t": 37.14,
+  "sound": "pig3.mp3",
+  "tag": "pig",
+  "len": 1.37,
+  "peak_db": -22,
+  "rms_db": null
+ },
+ {
+  "t": 10.96,
+  "sound": "coins.mp3",
+  "tag": "bag of money",
+  "len": 1.0,
+  "peak_db": null,
+  "rms_db": -27
+ },
+ {
+  "t": 12.26,
+  "sound": "steps.mp3",
+  "tag": "son leaves",
+  "len": 2.4,
+  "peak_db": null,
+  "rms_db": -32
+ },
+ {
+  "t": 14.38,
+  "sound": "laugh.mp3",
+  "tag": "party laugh",
+  "len": 4.57,
+  "peak_db": -31,
+  "rms_db": null
+ },
+ {
+  "t": 14.74,
+  "sound": "coins.mp3",
+  "tag": "coins wasted",
+  "len": 1.0,
+  "peak_db": null,
+  "rms_db": -28
+ },
+ {
+  "t": 18.02,
+  "sound": "deep-whoosh.mp3",
+  "tag": "money gone",
+  "len": 3.94,
+  "peak_db": -24,
+  "rms_db": null
+ },
+ {
+  "t": 19.3,
+  "sound": "bass-hit.mp3",
+  "tag": "famine hits",
+  "len": 0.79,
+  "peak_db": -20,
+  "rms_db": null
+ },
+ {
+  "t": 39.32,
+  "sound": "steps.mp3",
+  "tag": "tired walk home",
+  "len": 3.53,
+  "peak_db": null,
+  "rms_db": -32
+ },
+ {
+  "t": 42.58,
+  "sound": "steps.mp3",
+  "tag": "father runs",
+  "len": 0.89,
+  "peak_db": null,
+  "rms_db": -29
+ },
+ {
+  "t": 43.92,
+  "sound": "sparkle.mp3",
+  "tag": "hug",
+  "len": 1.2,
+  "peak_db": null,
+  "rms_db": -28
+ },
+ {
+  "t": 45.88,
+  "sound": "steps.mp3",
+  "tag": "servants run",
+  "len": 1.08,
+  "peak_db": null,
+  "rms_db": -33
+ },
+ {
+  "t": 47.68,
+  "sound": "sparkle.mp3",
+  "tag": "ring",
+  "len": 1.2,
+  "peak_db": null,
+  "rms_db": -25
+ },
+ {
+  "t": 48.96,
+  "sound": "sparkle.mp3",
+  "tag": "sandals",
+  "len": 1.0,
+  "peak_db": null,
+  "rms_db": -26
+ },
+ {
+  "t": 50.74,
+  "sound": "laugh.mp3",
+  "tag": "feast cheer",
+  "len": 4.57,
+  "peak_db": -24,
+  "rms_db": null
+ },
+ {
+  "t": 55.3,
+  "sound": "sparkle.mp3",
+  "tag": "God loves us",
+  "len": 1.6,
+  "peak_db": null,
+  "rms_db": -24
+ }
+]
