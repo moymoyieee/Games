@@ -65,16 +65,17 @@ const glyphMat = (rx: number) => mat('gm' + rx, () => { const t = glyphTex().clo
 
 // ---------------- the river ----------------
 export const RIVER_Z = -4;   // the near bank (water toward -z)
-export const Nile: React.FC<{x0: number; x1: number; f: number; dusk?: boolean}> = ({x0, x1, f, dusk}) => {
-  const w = x1 - x0, cx = (x0 + x1) / 2;
+export const Nile: React.FC<{x0: number; x1: number; f: number; dusk?: boolean; blood?: number}> = ({x0, x1, f, dusk, blood = 0}) => {
+  const w = x1 - x0, cx = (x0 + x1) / 2, bk = Math.round(Math.max(0, Math.min(1, blood)) * 10) / 10;
+  const bl = (c: string, r: string) => (bk > 0 ? '#' + new THREE.Color(c).lerp(new THREE.Color(r), bk).getHexString() : c);
   return (<group>
-    <mesh geometry={G.plane} material={col(dusk ? '#6a78b0' : '#5a9ac8')} rotation={[-Math.PI / 2, 0, 0]} position={[cx, -0.12, RIVER_Z - 16]} scale={[w, 32, 1]} />
-    <mesh geometry={G.plane} material={col(dusk ? '#8a96c4' : '#7ab4d8')} rotation={[-Math.PI / 2, 0, 0]} position={[cx, -0.115, RIVER_Z - 1.6]} scale={[w, 3.2, 1]} />
+    <mesh geometry={G.plane} material={col(bl(dusk ? '#6a78b0' : '#5a9ac8', '#9a1a1a'))} rotation={[-Math.PI / 2, 0, 0]} position={[cx, -0.12, RIVER_Z - 16]} scale={[w, 32, 1]} />
+    <mesh geometry={G.plane} material={col(bl(dusk ? '#8a96c4' : '#7ab4d8', '#b8302a'))} rotation={[-Math.PI / 2, 0, 0]} position={[cx, -0.115, RIVER_Z - 1.6]} scale={[w, 3.2, 1]} />
     {/* sloping mud bank */}
     <mesh geometry={G.box} material={col('#a88a5a')} position={[cx, -0.09, RIVER_Z + 0.1]} rotation={[0.08, 0, 0]} scale={[w, 0.1, 0.8]} receiveShadow />
     {/* ripples */}
     {Array.from({length: 14}, (_, i) => { const x = x0 + ((i * 37 + f * 0.04) % w), z = RIVER_Z - 2 - (i % 5) * 2.6;
-      return <mesh key={i} geometry={G.plane} material={col(dusk ? '#c8b8d8' : '#a8d4ee')} rotation={[-Math.PI / 2, 0, 0]} position={[x, -0.11, z]} scale={[1.2, 0.08, 1]} />; })}
+      return <mesh key={i} geometry={G.plane} material={col(bl(dusk ? '#c8b8d8' : '#a8d4ee', '#d85a4a'))} rotation={[-Math.PI / 2, 0, 0]} position={[x, -0.11, z]} scale={[1.2, 0.08, 1]} />; })}
   </group>);
 };
 export const Reeds: React.FC<{p: V3; n?: number; s?: number; cam: THREE.Vector3}> = ({p, n = 4, s = 1, cam}) => (<group>

@@ -1,0 +1,314 @@
+[
+ {
+  "t": 0.0,
+  "sound": "murmur.mp3",
+  "tag": "hall hook",
+  "len": 14.5,
+  "peak_db": null,
+  "rms_db": -42
+ },
+ {
+  "t": 44.1,
+  "sound": "murmur.mp3",
+  "tag": "hall heart",
+  "len": 2.16,
+  "peak_db": null,
+  "rms_db": -43
+ },
+ {
+  "t": 14.3,
+  "sound": "wind.mp3",
+  "tag": "brick field wind",
+  "len": 2.8,
+  "peak_db": null,
+  "rms_db": -42
+ },
+ {
+  "t": 24.14,
+  "sound": "birds.mp3",
+  "tag": "river birds",
+  "len": 4.2,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 28.34,
+  "sound": "frogs.mp3",
+  "tag": "frogs",
+  "len": 4.5,
+  "peak_db": null,
+  "rms_db": -34
+ },
+ {
+  "t": 30.52,
+  "sound": "flies.mp3",
+  "tag": "lice",
+  "len": 1.3,
+  "peak_db": null,
+  "rms_db": -36
+ },
+ {
+  "t": 31.2,
+  "sound": "flies.mp3",
+  "tag": "flies",
+  "len": 1.64,
+  "peak_db": null,
+  "rms_db": -35
+ },
+ {
+  "t": 32.84,
+  "sound": "wind.mp3",
+  "tag": "sick wind",
+  "len": 4.1,
+  "peak_db": null,
+  "rms_db": -42
+ },
+ {
+  "t": 36.98,
+  "sound": "hail.mp3",
+  "tag": "hail",
+  "len": 2.48,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 38.96,
+  "sound": "locusts.mp3",
+  "tag": "locusts",
+  "len": 2.42,
+  "peak_db": null,
+  "rms_db": -37
+ },
+ {
+  "t": 41.38,
+  "sound": "wind.mp3",
+  "tag": "dark wind",
+  "len": 2.7,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 46.26,
+  "sound": "wind.mp3",
+  "tag": "goshen wind",
+  "len": 5.8,
+  "peak_db": null,
+  "rms_db": -42
+ },
+ {
+  "t": 52.08,
+  "sound": "wind.mp3",
+  "tag": "night wind",
+  "len": 3.0,
+  "peak_db": null,
+  "rms_db": -44
+ },
+ {
+  "t": 54.98,
+  "sound": "wind.mp3",
+  "tag": "night wind",
+  "len": 3.0,
+  "peak_db": null,
+  "rms_db": -44
+ },
+ {
+  "t": 60.96,
+  "sound": "wind.mp3",
+  "tag": "desert wind",
+  "len": 4.0,
+  "peak_db": null,
+  "rms_db": -46
+ },
+ {
+  "t": 60.96,
+  "sound": "steps.mp3",
+  "tag": "people walk",
+  "len": 4.0,
+  "peak_db": null,
+  "rms_db": -36
+ },
+ {
+  "t": 4.14,
+  "sound": "bass-hit.mp3",
+  "tag": "said no",
+  "len": 0.79,
+  "peak_db": -19,
+  "rms_db": null
+ },
+ {
+  "t": 5.3,
+  "sound": "steps.mp3",
+  "tag": "walk in",
+  "len": 1.7,
+  "peak_db": null,
+  "rms_db": -33
+ },
+ {
+  "t": 15.92,
+  "sound": "swing.mp3",
+  "tag": "whip crack",
+  "len": 0.92,
+  "peak_db": -15,
+  "rms_db": null
+ },
+ {
+  "t": 17.64,
+  "sound": "stone-drop.mp3",
+  "tag": "staff drops",
+  "len": 0.52,
+  "peak_db": -10,
+  "rms_db": null
+ },
+ {
+  "t": 19.1,
+  "sound": "hiss.mp3",
+  "tag": "snake",
+  "len": 1.5,
+  "peak_db": -20,
+  "rms_db": null
+ },
+ {
+  "t": 21.26,
+  "sound": "stone-drop.mp3",
+  "tag": "magicians staffs",
+  "len": 0.43,
+  "peak_db": -10,
+  "rms_db": null
+ },
+ {
+  "t": 21.5,
+  "sound": "hiss.mp3",
+  "tag": "their snakes",
+  "len": 1.04,
+  "peak_db": -15,
+  "rms_db": null
+ },
+ {
+  "t": 22.76,
+  "sound": "deep-whoosh.mp3",
+  "tag": "swallowed",
+  "len": 3.94,
+  "peak_db": -21,
+  "rms_db": null
+ },
+ {
+  "t": 23.2,
+  "sound": "gasp.mp3",
+  "tag": "court gasps",
+  "len": 1.49,
+  "peak_db": -22,
+  "rms_db": null
+ },
+ {
+  "t": 24.68,
+  "sound": "bass-hit.mp3",
+  "tag": "God struck",
+  "len": 0.79,
+  "peak_db": -19,
+  "rms_db": null
+ },
+ {
+  "t": 26.86,
+  "sound": "deep-whoosh.mp3",
+  "tag": "turns to blood",
+  "len": 4.86,
+  "peak_db": -22,
+  "rms_db": null
+ },
+ {
+  "t": 27.54,
+  "sound": "gasp.mp3",
+  "tag": "gasp blood",
+  "len": 1.49,
+  "peak_db": -23,
+  "rms_db": null
+ },
+ {
+  "t": 33.68,
+  "sound": "sheep.mp3",
+  "tag": "sick animal",
+  "len": 3.34,
+  "peak_db": -18,
+  "rms_db": null
+ },
+ {
+  "t": 37.08,
+  "sound": "thunder.mp3",
+  "tag": "thunder",
+  "len": 3.0,
+  "peak_db": -18,
+  "rms_db": null
+ },
+ {
+  "t": 37.28,
+  "sound": "fire-soft.mp3",
+  "tag": "fire",
+  "len": 2.6,
+  "peak_db": null,
+  "rms_db": -44
+ },
+ {
+  "t": 41.6,
+  "sound": "deep-whoosh.mp3",
+  "tag": "darkness falls",
+  "len": 5.26,
+  "peak_db": -21,
+  "rms_db": null
+ },
+ {
+  "t": 45.26,
+  "sound": "bass-hit.mp3",
+  "tag": "heart hard",
+  "len": 0.79,
+  "peak_db": -19,
+  "rms_db": null
+ },
+ {
+  "t": 47.26,
+  "sound": "sheep.mp3",
+  "tag": "lamb",
+  "len": 1.95,
+  "peak_db": -18,
+  "rms_db": null
+ },
+ {
+  "t": 54.04,
+  "sound": "deep-whoosh.mp3",
+  "tag": "midnight",
+  "len": 5.74,
+  "peak_db": -26,
+  "rms_db": null
+ },
+ {
+  "t": 55.34,
+  "sound": "sparkle.mp3",
+  "tag": "passed over",
+  "len": 2.4,
+  "peak_db": null,
+  "rms_db": -27
+ },
+ {
+  "t": 59.38,
+  "sound": "bass-hit.mp3",
+  "tag": "Go!",
+  "len": 0.79,
+  "peak_db": -19,
+  "rms_db": null
+ },
+ {
+  "t": 62.74,
+  "sound": "deep-whoosh.mp3",
+  "tag": "red sea",
+  "len": 4.51,
+  "peak_db": -23,
+  "rms_db": null
+ },
+ {
+  "t": 64.52,
+  "sound": "bass-hit.mp3",
+  "tag": "next",
+  "len": 0.79,
+  "peak_db": -19,
+  "rms_db": null
+ }
+]

@@ -47,7 +47,8 @@ export type Who = 'goldman' | 'woman' | 'man' | 'grandma' | 'youngman' | 'youngw
   | 'samson' | 'samsonbald' | 'samsonblind' | 'samsongrow' | 'delilah' | 'lord1' | 'lord2' | 'lord3'   // Samson and the pillars
   | 'jochebed' | 'miriam' | 'pharaoh' | 'princess' | 'maid1' | 'maid2' | 'guard1' | 'guard2' | 'moses'   // Baby Moses
   | 'dad' | 'son' | 'sonrich' | 'sonpoor' | 'sonrobe' | 'friend1' | 'friend2' | 'friend3' | 'farmer' | 'servant1' | 'servant2'   // Prodigal Son
-  | 'mosesprince' | 'mosesherd' | 'taskmaster' | 'slave1' | 'slave2' | 'zipporah';   // Moses Ep. 2
+  | 'mosesprince' | 'mosesherd' | 'taskmaster' | 'slave1' | 'slave2' | 'zipporah'   // Moses Ep. 2
+  | 'aaron' | 'magician1' | 'magician2' | 'egypt1' | 'egypt2' | 'egypt3' | 'hebkid';   // Moses Ep. 3
 export type View = 'front' | 'side' | 'back';
 type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave' | 'locks' | 'bald';
 type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater' | 'salakot' | 'buri' | 'helm' | 'helmet' | 'crown' | 'helmbig' | 'cone' | 'nemes';
@@ -155,6 +156,13 @@ export const LOOKS: Record<Who, Look> = {
   slave1: {skin: '#9a6440', hair: '#1e1612', hairStyle: 'part', outfit: 'tunic', main: '#a8946a', second: '#9a6440', accent: '#6b5a40', beard: '#1e1612', scale: 0.98, shoe: '#6b4a2a'},
   slave2: {skin: '#a8714a', hair: '#2a1a14', hairStyle: 'kid', outfit: 'tunic', main: '#b8a478', second: '#a8714a', accent: '#6b5a40', scale: 0.94, shoe: '#6b4a2a'},
   zipporah: {skin: '#a87048', hair: '#1e1612', hairStyle: 'bun', outfit: 'dress', main: '#3f6f9a', second: '#f2e3c0', accent: '#b2391f', scale: 0.95, shoe: '#6b4a2a'},
+  aaron: {skin: '#a8714a', hair: '#5a4a3a', hairStyle: 'wave', outfit: 'robe', main: '#5a6a9a', second: '#e9dcc0', accent: '#e8b83a', beard: '#8a7a68', scale: 1.0, shoe: '#5a3a22'},
+  magician1: {skin: '#b98458', hair: '#141018', hairStyle: 'slick', hat: 'cone', hatCol: '#2a2a4a', hatBand: '#e8b83a', outfit: 'robe', main: '#2a2a4a', second: '#e8b83a', accent: '#e8b83a', scale: 1.0, shoe: '#2a1d1a'},
+  magician2: {skin: '#a87048', hair: '#141018', hairStyle: 'part', hat: 'cone', hatCol: '#4a2a5a', hatBand: '#e8b83a', outfit: 'robe', main: '#4a2a5a', second: '#e8b83a', accent: '#e8b83a', beard: '#141018', scale: 0.98, shoe: '#2a1d1a'},
+  egypt1: {skin: '#c08a5e', hair: '#141018', hairStyle: 'slick', outfit: 'tunic', main: '#f2ead6', second: '#3f8a8c', accent: '#3f8a8c', scale: 1.0, shoe: '#6b4a2a'},
+  egypt2: {skin: '#b07a50', hair: '#141018', hairStyle: 'bob', outfit: 'dress', main: '#f2ead6', second: '#d0532f', accent: '#d0532f', scale: 0.95, shoe: '#8a6a48'},
+  egypt3: {skin: '#a8714a', hair: '#141018', hairStyle: 'part', outfit: 'tunic', main: '#e9e0c8', second: '#e8b83a', accent: '#7a4a22', bigArms: true, wide: 1.1, scale: 1.04, shoe: '#6b4a2a'},
+  hebkid: {skin: '#a8714a', hair: '#2a1a14', hairStyle: 'kid', outfit: 'tunic', main: '#c8a46a', second: '#a8714a', accent: '#6b5a40', scale: 0.66, headK: 1.1, shoe: '#6b4a2a'},
 };
 
 // ---------- SHAPE language per character (see review_shape/SHAPE_GUIDE.md) ----------
@@ -252,6 +260,13 @@ export const SHAPES: Record<Who, Shape> = {   // FACES: all heads are balls now 
   slave1:     {w: 1.0, h: 0.98, jaw: 0.06, sq: 2.2, sk: 0.02, lean: 0.0, tilt: 0.0},
   slave2:     {w: 1.02, h: 0.97, jaw: 0.0, sq: 2.0, sk: 0.03, lean: 0.0, tilt: 0.0},
   zipporah:   {w: 0.98, h: 1.0, jaw: -0.02, sq: 2.0, sk: 0.02, lean: 0.0, tilt: 0.0},
+  aaron:      {w: 1.0, h: 1.0, jaw: 0.04, sq: 2.2, sk: -0.02, lean: 0.01, tilt: 0.0},
+  magician1:  {w: 0.98, h: 1.02, jaw: 0.08, sq: 2.3, sk: 0.03, lean: 0.0, tilt: 0.03},
+  magician2:  {w: 1.04, h: 0.97, jaw: 0.06, sq: 2.2, sk: -0.03, lean: 0.0, tilt: -0.02},
+  egypt1:     {w: 1.0, h: 0.98, jaw: 0.04, sq: 2.1, sk: 0.02, lean: 0.0, tilt: 0.0},
+  egypt2:     {w: 0.98, h: 1.0, jaw: -0.02, sq: 2.0, sk: 0.02, lean: 0.0, tilt: 0.0},
+  egypt3:     {w: 1.05, h: 0.97, jaw: 0.1, sq: 2.3, sk: 0.0, lean: 0.0, tilt: 0.0},
+  hebkid:     {w: 1.02, h: 0.97, jaw: 0.0, sq: 2.0, sk: 0.03, lean: 0.0, tilt: 0.0},
 };
 type Pt = [number, number];
 /** filled brush stroke along a quadratic curve p0-c-p1 with width w0 -> wm (middle) -> w1 (pointed or blunt ends) */
