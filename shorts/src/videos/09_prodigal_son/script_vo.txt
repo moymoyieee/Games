@@ -1,14 +1,13 @@
-[hook] He ran away with his dad's money… and ended up so hungry, he wanted to eat pig food.
-[ask] A man had two sons. The younger one said: "Father, give me my share of the money now."
-[leave] So the father split it. And the son packed everything and left for a far country.
-[party] There, he wasted all of it on wild living.
-[famine] Then the money ran out… and a terrible famine hit the land.
-[pigs] The only job he could find? Feeding pigs. He was so hungry, he wanted to eat their pods. And no one gave him anything.
-[think] Then he came to his senses: "My father's servants have more than enough bread… and here I am, starving!"
-[plan] "I'll go home and say: Father, I have sinned. I'm not worthy to be your son. Make me one of your servants."
-[road] But while he was still a long way off… his father saw him.
-[run] And he ran. He hugged him and kissed him.
-[robe] "Bring the best robe! Put a ring on his hand and sandals on his feet!"
-[feast] "Let's celebrate! My son was dead, and is alive again. He was lost, and is found!"
-[brother] But the older brother was angry and would not go in.
-[end] That's how God loves us. No matter how far we run… he's waiting to run to us.
+[hook] He ran off with his dad's money… and ended up wanting to eat pig food.
+[ask] A man had two sons. The younger said: "Father, give me my share now."
+[leave] So the father split it, and the son left for a far country.
+[party] There, he wasted it all on wild living.
+[famine] Then the money ran out… and a terrible famine hit.
+[pigs] He got a job feeding pigs. He was so hungry, he wanted their pods. No one gave him anything.
+[think] Then he came to his senses: "My father's servants have plenty of bread… and I'm starving!"
+[plan] "I'll go home and say: Father, I have sinned. Make me one of your servants."
+[road] But while he was still far away… his father saw him.
+[run] And he ran to him, hugged him and kissed him.
+[robe] "Bring the best robe! A ring for his hand, sandals for his feet!"
+[feast] "Let's celebrate! My son was lost… and is found!"
+[end] That's how God loves us. However far we run… He runs to us.
