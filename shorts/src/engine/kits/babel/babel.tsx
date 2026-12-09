@@ -33,7 +33,7 @@ export const brickTex = (base = '#c8885a') => once('brk' + base, () => { const [
   for (let r = 0; r < 8; r++) for (let k = -1; k < 5; k++) { const x = k * 64 + (r % 2) * 32 + 2, y = r * 32 + 2; const v = (rnd() - 0.5) * 24;
     const cc = new THREE.Color(base); cc.offsetHSL(0, 0, v / 255); g.fillStyle = '#' + cc.getHexString(); g.fillRect(x, y, 60, 28); }
   const t = tex(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; return t; });
-export type BubbleK = 'brick' | 'huh' | 'tower' | 'glyph1' | 'glyph2' | 'glyph3' | 'happy' | 'bread' | 'home';
+export type BubbleK = 'brick' | 'huh' | 'tower' | 'glyph1' | 'glyph2' | 'glyph3' | 'happy' | 'bread' | 'home' | 'egypt';
 /** comic speech bubble with a picture inside (no words): tail at the bottom left */
 export const bubbleTex = (k: BubbleK) => once('bub' + k, () => { const [c, g] = cv(384, 320), rnd = R(k.length * 97 + 3);
   g.beginPath(); g.ellipse(192, 140, 170, 118, 0, 0, 7); g.moveTo(110, 238); g.lineTo(70, 312); g.lineTo(170, 250); fillInk(g, '#fbf6ec', 9);
@@ -50,6 +50,8 @@ export const bubbleTex = (k: BubbleK) => once('bub' + k, () => { const [c, g] = 
       g.lineWidth = 5; g.strokeStyle = '#8a4a1e'; for (const d of [-24, 0, 24]) { g.beginPath(); g.moveTo(x + d - 8, y - 22); g.lineTo(x + d + 8, y - 6); g.stroke(); } } }
   else if (k === 'home') { g.beginPath(); g.rect(122, 140, 140, 90); fillInk(g, '#d8c8a0', 7); g.beginPath(); g.moveTo(108, 142); g.lineTo(192, 70); g.lineTo(276, 142); g.closePath(); fillInk(g, '#8a5a32', 7);
       g.beginPath(); g.rect(178, 180, 30, 50); fillInk(g, '#4a2a1e', 5); g.beginPath(); g.arc(300, 70, 22, 0, 7); g.fillStyle = '#f2b234'; g.fill(); }
+  else if (k === 'egypt') { for (const [x, w, h] of [[150, 150, 110], [250, 110, 80]] as [number, number, number][]) { g.beginPath(); g.moveTo(x - w / 2, 220); g.lineTo(x, 220 - h); g.lineTo(x + w / 2, 220); g.closePath(); fillInk(g, '#e0b868', 7); }
+      g.beginPath(); g.arc(290, 80, 24, 0, 7); g.fillStyle = '#f2b234'; g.fill(); g.fillStyle = '#5a4a3a'; for (let i = 0; i < 4; i++) { g.beginPath(); g.arc(110 + i * 22, 238, 6, 0, 7); g.fill(); } }
   else if (k === 'happy') { for (const [x, y, cc] of [[140, 140, '#d0532f'], [250, 140, '#3f8a8c']] as [number, number, string][]) { g.beginPath(); g.arc(x, y, 42, 0, 7); fillInk(g, cc, 7);
     g.beginPath(); g.arc(x, y + 6, 20, 0.2, Math.PI - 0.2); g.lineWidth = 7; g.strokeStyle = INK; g.stroke(); } g.beginPath(); g.moveTo(182, 140); g.lineTo(208, 140); g.lineWidth = 10; g.strokeStyle = INK; g.stroke(); }
   else {   // scribbled "foreign" squiggles, a different hand for each glyph set

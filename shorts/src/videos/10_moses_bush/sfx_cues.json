@@ -1,0 +1,314 @@
+[
+ {
+  "t": 0.0,
+  "sound": "fire-soft.mp3",
+  "tag": "bush fire hook",
+  "len": 5.44,
+  "peak_db": null,
+  "rms_db": -38
+ },
+ {
+  "t": 0.0,
+  "sound": "wind.mp3",
+  "tag": "mountain wind",
+  "len": 5.44,
+  "peak_db": null,
+  "rms_db": -44
+ },
+ {
+  "t": 24.84,
+  "sound": "fire-soft.mp3",
+  "tag": "bush fire bush",
+  "len": 30.12,
+  "peak_db": null,
+  "rms_db": -38
+ },
+ {
+  "t": 24.84,
+  "sound": "wind.mp3",
+  "tag": "mountain wind",
+  "len": 5.88,
+  "peak_db": null,
+  "rms_db": -44
+ },
+ {
+  "t": 30.34,
+  "sound": "wind.mp3",
+  "tag": "mountain wind",
+  "len": 5.88,
+  "peak_db": null,
+  "rms_db": -44
+ },
+ {
+  "t": 35.84,
+  "sound": "wind.mp3",
+  "tag": "mountain wind",
+  "len": 5.88,
+  "peak_db": null,
+  "rms_db": -44
+ },
+ {
+  "t": 41.34,
+  "sound": "wind.mp3",
+  "tag": "mountain wind",
+  "len": 5.88,
+  "peak_db": null,
+  "rms_db": -44
+ },
+ {
+  "t": 46.84,
+  "sound": "wind.mp3",
+  "tag": "mountain wind",
+  "len": 5.88,
+  "peak_db": null,
+  "rms_db": -44
+ },
+ {
+  "t": 52.34,
+  "sound": "wind.mp3",
+  "tag": "mountain wind",
+  "len": 2.62,
+  "peak_db": null,
+  "rms_db": -44
+ },
+ {
+  "t": 5.44,
+  "sound": "murmur.mp3",
+  "tag": "palace court",
+  "len": 2.4,
+  "peak_db": null,
+  "rms_db": -36
+ },
+ {
+  "t": 7.84,
+  "sound": "wind.mp3",
+  "tag": "brick field wind",
+  "len": 5.58,
+  "peak_db": null,
+  "rms_db": -42
+ },
+ {
+  "t": 14.8,
+  "sound": "murmur.mp3",
+  "tag": "palace 2",
+  "len": 2.38,
+  "peak_db": null,
+  "rms_db": -42
+ },
+ {
+  "t": 17.18,
+  "sound": "wind.mp3",
+  "tag": "desert wind",
+  "len": 5.5,
+  "peak_db": null,
+  "rms_db": -42
+ },
+ {
+  "t": 20.56,
+  "sound": "wind.mp3",
+  "tag": "midian wind",
+  "len": 4.28,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 54.96,
+  "sound": "wind.mp3",
+  "tag": "road wind",
+  "len": 5.88,
+  "peak_db": null,
+  "rms_db": -42
+ },
+ {
+  "t": 3.94,
+  "sound": "deep-whoosh.mp3",
+  "tag": "voice",
+  "len": 4.51,
+  "peak_db": -17,
+  "rms_db": null
+ },
+ {
+  "t": 9.64,
+  "sound": "swing.mp3",
+  "tag": "beating 1",
+  "len": 0.92,
+  "peak_db": -17,
+  "rms_db": null
+ },
+ {
+  "t": 10.14,
+  "sound": "swing.mp3",
+  "tag": "beating 2",
+  "len": 0.85,
+  "peak_db": -18,
+  "rms_db": null
+ },
+ {
+  "t": 8.84,
+  "sound": "gasp.mp3",
+  "tag": "Moses sees",
+  "len": 1.49,
+  "peak_db": -19,
+  "rms_db": null
+ },
+ {
+  "t": 11.58,
+  "sound": "steps.mp3",
+  "tag": "Moses rushes",
+  "len": 0.38,
+  "peak_db": null,
+  "rms_db": -30
+ },
+ {
+  "t": 12.19,
+  "sound": "stone-drop.mp3",
+  "tag": "falls",
+  "len": 0.78,
+  "peak_db": -14,
+  "rms_db": null
+ },
+ {
+  "t": 13.04,
+  "sound": "steps.mp3",
+  "tag": "sand",
+  "len": 1.0,
+  "peak_db": null,
+  "rms_db": -31
+ },
+ {
+  "t": 16.22,
+  "sound": "bass-hit.mp3",
+  "tag": "wanted dead",
+  "len": 0.79,
+  "peak_db": -20,
+  "rms_db": null
+ },
+ {
+  "t": 17.28,
+  "sound": "steps.mp3",
+  "tag": "Moses runs",
+  "len": 1.93,
+  "peak_db": null,
+  "rms_db": -30
+ },
+ {
+  "t": 21.08,
+  "sound": "sparkle.mp3",
+  "tag": "married",
+  "len": 1.2,
+  "peak_db": null,
+  "rms_db": -27
+ },
+ {
+  "t": 22.94,
+  "sound": "sheep.mp3",
+  "tag": "sheep",
+  "len": 2.34,
+  "peak_db": -20,
+  "rms_db": null
+ },
+ {
+  "t": 24.94,
+  "sound": "steps.mp3",
+  "tag": "walk to the bush",
+  "len": 2.2,
+  "peak_db": null,
+  "rms_db": -34
+ },
+ {
+  "t": 25.44,
+  "sound": "sheep.mp3",
+  "tag": "sheep 2",
+  "len": 2.12,
+  "peak_db": -25,
+  "rms_db": null
+ },
+ {
+  "t": 29.24,
+  "sound": "sparkle.mp3",
+  "tag": "not burned",
+  "len": 1.4,
+  "peak_db": null,
+  "rms_db": -26
+ },
+ {
+  "t": 32.04,
+  "sound": "deep-whoosh.mp3",
+  "tag": "Moses! Moses!",
+  "len": 4.51,
+  "peak_db": -19,
+  "rms_db": null
+ },
+ {
+  "t": 35.74,
+  "sound": "deep-whoosh.mp3",
+  "tag": "take off",
+  "len": 4.21,
+  "peak_db": -25,
+  "rms_db": null
+ },
+ {
+  "t": 38.68,
+  "sound": "bass-hit.mp3",
+  "tag": "holy ground",
+  "len": 0.79,
+  "peak_db": -22,
+  "rms_db": null
+ },
+ {
+  "t": 43.34,
+  "sound": "deep-whoosh.mp3",
+  "tag": "now go",
+  "len": 4.21,
+  "peak_db": -21,
+  "rms_db": null
+ },
+ {
+  "t": 50.0,
+  "sound": "sparkle.mp3",
+  "tag": "I will be with you",
+  "len": 1.4,
+  "peak_db": null,
+  "rms_db": -26
+ },
+ {
+  "t": 52.31,
+  "sound": "stone-drop.mp3",
+  "tag": "staff drops",
+  "len": 0.52,
+  "peak_db": -17,
+  "rms_db": null
+ },
+ {
+  "t": 53.9,
+  "sound": "hiss.mp3",
+  "tag": "snake",
+  "len": 1.8,
+  "peak_db": -19,
+  "rms_db": null
+ },
+ {
+  "t": 54.2,
+  "sound": "gasp.mp3",
+  "tag": "Moses jumps",
+  "len": 1.65,
+  "peak_db": -25,
+  "rms_db": null
+ },
+ {
+  "t": 55.16,
+  "sound": "steps.mp3",
+  "tag": "walk to Egypt",
+  "len": 4.5,
+  "peak_db": null,
+  "rms_db": -35
+ },
+ {
+  "t": 60.32,
+  "sound": "bass-hit.mp3",
+  "tag": "next: plagues",
+  "len": 0.79,
+  "peak_db": -19,
+  "rms_db": null
+ }
+]

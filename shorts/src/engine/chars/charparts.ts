@@ -46,7 +46,8 @@ export type Who = 'goldman' | 'woman' | 'man' | 'grandma' | 'youngman' | 'youngw
   | 'elijah' | 'baal1' | 'baal2' | 'baal3' | 'baal4' | 'baal5' | 'baal6' | 'ppl1' | 'ppl2' | 'ppl3' | 'ppl4'   // Elijah on Mount Carmel
   | 'samson' | 'samsonbald' | 'samsonblind' | 'samsongrow' | 'delilah' | 'lord1' | 'lord2' | 'lord3'   // Samson and the pillars
   | 'jochebed' | 'miriam' | 'pharaoh' | 'princess' | 'maid1' | 'maid2' | 'guard1' | 'guard2' | 'moses'   // Baby Moses
-  | 'dad' | 'son' | 'sonrich' | 'sonpoor' | 'sonrobe' | 'friend1' | 'friend2' | 'friend3' | 'farmer' | 'servant1' | 'servant2';   // Prodigal Son
+  | 'dad' | 'son' | 'sonrich' | 'sonpoor' | 'sonrobe' | 'friend1' | 'friend2' | 'friend3' | 'farmer' | 'servant1' | 'servant2'   // Prodigal Son
+  | 'mosesprince' | 'mosesherd' | 'taskmaster' | 'slave1' | 'slave2' | 'zipporah';   // Moses Ep. 2
 export type View = 'front' | 'side' | 'back';
 type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave' | 'locks' | 'bald';
 type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater' | 'salakot' | 'buri' | 'helm' | 'helmet' | 'crown' | 'helmbig' | 'cone' | 'nemes';
@@ -148,6 +149,12 @@ export const LOOKS: Record<Who, Look> = {
   farmer: {skin: '#9a6440', hair: '#1e1612', hairStyle: 'part', outfit: 'tunic', main: '#6b8a4a', second: '#e9dcc0', accent: '#5a3a24', beard: '#1e1612', bigArms: true, wide: 1.15, scale: 1.06, shoe: '#4a2a14'},
   servant1: {skin: '#a8714a', hair: '#141018', hairStyle: 'slick', outfit: 'tunic', main: '#e9e0c8', second: '#f6f0e2', accent: '#8a5a32', scale: 0.98, shoe: '#6b4a2a'},
   servant2: {skin: '#9a6440', hair: '#141018', hairStyle: 'bun', outfit: 'dress', main: '#e9e0c8', second: '#f6f0e2', accent: '#3f8a8c', scale: 0.92, shoe: '#8a6a48'},
+  mosesprince: {skin: '#b07a4e', hair: '#2a1a14', hairStyle: 'slick', outfit: 'robe', main: '#f6f0e2', second: '#e8b83a', accent: '#2f5aa8', scale: 1.02, shoe: '#c8913e'},
+  mosesherd: {skin: '#a8714a', hair: '#3a2a20', hairStyle: 'wave', outfit: 'robe', main: '#9a7a52', second: '#e9dcc0', accent: '#b2391f', beard: '#4a3a2a', scale: 1.02, shoe: '#5a3a22'},
+  taskmaster: {skin: '#b98458', hair: '#141018', hairStyle: 'slick', outfit: 'tunic', main: '#f2ead6', second: '#e8b83a', accent: '#a8332a', bigArms: true, wide: 1.15, scale: 1.08, shoe: '#6b4a2a'},
+  slave1: {skin: '#9a6440', hair: '#1e1612', hairStyle: 'part', outfit: 'tunic', main: '#a8946a', second: '#9a6440', accent: '#6b5a40', beard: '#1e1612', scale: 0.98, shoe: '#6b4a2a'},
+  slave2: {skin: '#a8714a', hair: '#2a1a14', hairStyle: 'kid', outfit: 'tunic', main: '#b8a478', second: '#a8714a', accent: '#6b5a40', scale: 0.94, shoe: '#6b4a2a'},
+  zipporah: {skin: '#a87048', hair: '#1e1612', hairStyle: 'bun', outfit: 'dress', main: '#3f6f9a', second: '#f2e3c0', accent: '#b2391f', scale: 0.95, shoe: '#6b4a2a'},
 };
 
 // ---------- SHAPE language per character (see review_shape/SHAPE_GUIDE.md) ----------
@@ -239,6 +246,12 @@ export const SHAPES: Record<Who, Shape> = {   // FACES: all heads are balls now 
   farmer:     {w: 1.06, h: 0.97, jaw: 0.14, sq: 2.4, sk: 0.0, lean: 0.0, tilt: 0.0},
   servant1:   {w: 1.0, h: 0.98, jaw: 0.04, sq: 2.1, sk: 0.02, lean: 0.0, tilt: 0.0},
   servant2:   {w: 1.0, h: 0.98, jaw: -0.02, sq: 2.0, sk: -0.02, lean: 0.0, tilt: 0.0},
+  mosesprince: {w: 1.0, h: 0.99, jaw: 0.04, sq: 2.2, sk: 0.02, lean: 0.0, tilt: 0.0},
+  mosesherd:  {w: 1.0, h: 1.0, jaw: 0.06, sq: 2.2, sk: 0.02, lean: 0.01, tilt: 0.0},
+  taskmaster: {w: 1.06, h: 0.96, jaw: 0.14, sq: 2.4, sk: -0.02, lean: 0.0, tilt: 0.0},
+  slave1:     {w: 1.0, h: 0.98, jaw: 0.06, sq: 2.2, sk: 0.02, lean: 0.0, tilt: 0.0},
+  slave2:     {w: 1.02, h: 0.97, jaw: 0.0, sq: 2.0, sk: 0.03, lean: 0.0, tilt: 0.0},
+  zipporah:   {w: 0.98, h: 1.0, jaw: -0.02, sq: 2.0, sk: 0.02, lean: 0.0, tilt: 0.0},
 };
 type Pt = [number, number];
 /** filled brush stroke along a quadratic curve p0-c-p1 with width w0 -> wm (middle) -> w1 (pointed or blunt ends) */
