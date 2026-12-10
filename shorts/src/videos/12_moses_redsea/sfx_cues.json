@@ -1,0 +1,234 @@
+[
+ {
+  "t": 0.0,
+  "sound": "waves.mp3",
+  "tag": "sea hook",
+  "len": 5.34,
+  "peak_db": null,
+  "rms_db": -43
+ },
+ {
+  "t": 15.68,
+  "sound": "waves.mp3",
+  "tag": "sea trap",
+  "len": 31.71,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 1.74,
+  "sound": "gallop.mp3",
+  "tag": "army comes",
+  "len": 3.2,
+  "peak_db": null,
+  "rms_db": -37
+ },
+ {
+  "t": 5.34,
+  "sound": "wind.mp3",
+  "tag": "desert wind",
+  "len": 5.4,
+  "peak_db": null,
+  "rms_db": -42
+ },
+ {
+  "t": 5.34,
+  "sound": "steps.mp3",
+  "tag": "people walk",
+  "len": 5.4,
+  "peak_db": null,
+  "rms_db": -34
+ },
+ {
+  "t": 10.76,
+  "sound": "murmur.mp3",
+  "tag": "hall",
+  "len": 2.16,
+  "peak_db": null,
+  "rms_db": -42
+ },
+ {
+  "t": 12.82,
+  "sound": "gallop.mp3",
+  "tag": "chariots race",
+  "len": 2.86,
+  "peak_db": null,
+  "rms_db": -36
+ },
+ {
+  "t": 15.68,
+  "sound": "murmur.mp3",
+  "tag": "crowd fear",
+  "len": 3.74,
+  "peak_db": null,
+  "rms_db": -36
+ },
+ {
+  "t": 25.22,
+  "sound": "fire-soft.mp3",
+  "tag": "pillar fire",
+  "len": 10.7,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 31.8,
+  "sound": "strong-wind.mp3",
+  "tag": "east wind",
+  "len": 4.12,
+  "peak_db": null,
+  "rms_db": -35
+ },
+ {
+  "t": 35.92,
+  "sound": "steps.mp3",
+  "tag": "walk through",
+  "len": 4.38,
+  "peak_db": null,
+  "rms_db": -33
+ },
+ {
+  "t": 40.3,
+  "sound": "gallop.mp3",
+  "tag": "chariots follow",
+  "len": 2.26,
+  "peak_db": null,
+  "rms_db": -35
+ },
+ {
+  "t": 50.44,
+  "sound": "tambourine.mp3",
+  "tag": "tambourine",
+  "len": 3.08,
+  "peak_db": null,
+  "rms_db": -35
+ },
+ {
+  "t": 48.04,
+  "sound": "birds.mp3",
+  "tag": "morning birds",
+  "len": 5.4,
+  "peak_db": null,
+  "rms_db": -46
+ },
+ {
+  "t": 53.52,
+  "sound": "wind.mp3",
+  "tag": "empty desert",
+  "len": 4.4,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 3.88,
+  "sound": "bass-hit.mp3",
+  "tag": "nowhere",
+  "len": 0.79,
+  "peak_db": -20,
+  "rms_db": null
+ },
+ {
+  "t": 9.16,
+  "sound": "sparkle.mp3",
+  "tag": "pillar of fire",
+  "len": 1.4,
+  "peak_db": null,
+  "rms_db": -28
+ },
+ {
+  "t": 12.02,
+  "sound": "bass-hit.mp3",
+  "tag": "changed his mind",
+  "len": 0.79,
+  "peak_db": -20,
+  "rms_db": null
+ },
+ {
+  "t": 17.9,
+  "sound": "gasp.mp3",
+  "tag": "people cry",
+  "len": 1.49,
+  "peak_db": -19,
+  "rms_db": null
+ },
+ {
+  "t": 23.44,
+  "sound": "sparkle.mp3",
+  "tag": "salvation",
+  "len": 1.6,
+  "peak_db": null,
+  "rms_db": -27
+ },
+ {
+  "t": 25.74,
+  "sound": "deep-whoosh.mp3",
+  "tag": "pillar moves",
+  "len": 4.51,
+  "peak_db": -23,
+  "rms_db": null
+ },
+ {
+  "t": 34.46,
+  "sound": "deep-whoosh.mp3",
+  "tag": "waters split",
+  "len": 5.74,
+  "peak_db": -19,
+  "rms_db": null
+ },
+ {
+  "t": 34.36,
+  "sound": "thunder.mp3",
+  "tag": "rumble",
+  "len": 2.6,
+  "peak_db": -21,
+  "rms_db": null
+ },
+ {
+  "t": 42.71,
+  "sound": "stone-drop.mp3",
+  "tag": "wheel off",
+  "len": 0.67,
+  "peak_db": -11,
+  "rms_db": null
+ },
+ {
+  "t": 42.78,
+  "sound": "swing.mp3",
+  "tag": "wheel rolls",
+  "len": 1.15,
+  "peak_db": -16,
+  "rms_db": null
+ },
+ {
+  "t": 46.36,
+  "sound": "waves.mp3",
+  "tag": "sea crashes",
+  "len": 3.0,
+  "peak_db": null,
+  "rms_db": -26
+ },
+ {
+  "t": 46.56,
+  "sound": "thunder.mp3",
+  "tag": "crash boom",
+  "len": 2.6,
+  "peak_db": -20,
+  "rms_db": null
+ },
+ {
+  "t": 48.6,
+  "sound": "sparkle.mp3",
+  "tag": "safe",
+  "len": 1.4,
+  "peak_db": null,
+  "rms_db": -27
+ },
+ {
+  "t": 56.34,
+  "sound": "bass-hit.mp3",
+  "tag": "next",
+  "len": 0.79,
+  "peak_db": -20,
+  "rms_db": null
+ }
+]
