@@ -1,0 +1,290 @@
+[
+ {
+  "t": 0.0,
+  "sound": "birds.mp3",
+  "tag": "dawn birds",
+  "len": 3.0,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 2.9,
+  "sound": "flies.mp3",
+  "tag": "jar flies",
+  "len": 3.12,
+  "peak_db": null,
+  "rms_db": -35
+ },
+ {
+  "t": 6.02,
+  "sound": "wind.mp3",
+  "tag": "desert wind",
+  "len": 5.7,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 6.02,
+  "sound": "steps.mp3",
+  "tag": "march",
+  "len": 4.42,
+  "peak_db": null,
+  "rms_db": -34
+ },
+ {
+  "t": 11.78,
+  "sound": "murmur.mp3",
+  "tag": "crowd grumbles",
+  "len": 4.92,
+  "peak_db": null,
+  "rms_db": -34
+ },
+ {
+  "t": 16.7,
+  "sound": "wind.mp3",
+  "tag": "promise wind",
+  "len": 3.1,
+  "peak_db": null,
+  "rms_db": -44
+ },
+ {
+  "t": 19.82,
+  "sound": "birds.mp3",
+  "tag": "morning birds",
+  "len": 10.8,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 30.64,
+  "sound": "murmur.mp3",
+  "tag": "camp",
+  "len": 5.3,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 36.02,
+  "sound": "wind.mp3",
+  "tag": "night wind",
+  "len": 4.02,
+  "peak_db": null,
+  "rms_db": -42
+ },
+ {
+  "t": 36.42,
+  "sound": "steps.mp3",
+  "tag": "sneaking",
+  "len": 2.0,
+  "peak_db": null,
+  "rms_db": -34
+ },
+ {
+  "t": 40.84,
+  "sound": "flies.mp3",
+  "tag": "worm flies",
+  "len": 2.46,
+  "peak_db": null,
+  "rms_db": -33
+ },
+ {
+  "t": 45.36,
+  "sound": "fire-soft.mp3",
+  "tag": "sabbath lamp",
+  "len": 1.98,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 47.34,
+  "sound": "birds.mp3",
+  "tag": "forty birds",
+  "len": 4.8,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 55.22,
+  "sound": "birds.mp3",
+  "tag": "end birds",
+  "len": 2.96,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 58.08,
+  "sound": "flies.mp3",
+  "tag": "end flies",
+  "len": 1.8,
+  "peak_db": null,
+  "rms_db": -34
+ },
+ {
+  "t": 0.2,
+  "sound": "sparkle.mp3",
+  "tag": "manna falls",
+  "len": 1.8,
+  "peak_db": null,
+  "rms_db": -28
+ },
+ {
+  "t": 5.04,
+  "sound": "bass-hit.mp3",
+  "tag": "worms!",
+  "len": 0.79,
+  "peak_db": -20,
+  "rms_db": null
+ },
+ {
+  "t": 4.4,
+  "sound": "gasp.mp3",
+  "tag": "hook gasp",
+  "len": 1.49,
+  "peak_db": -24,
+  "rms_db": null
+ },
+ {
+  "t": 10.74,
+  "sound": "stone-drop.mp3",
+  "tag": "boy sits",
+  "len": 0.59,
+  "peak_db": -14,
+  "rms_db": null
+ },
+ {
+  "t": 17.82,
+  "sound": "deep-whoosh.mp3",
+  "tag": "God speaks",
+  "len": 4.51,
+  "peak_db": -14,
+  "rms_db": null
+ },
+ {
+  "t": 18.32,
+  "sound": "sparkle.mp3",
+  "tag": "heaven",
+  "len": 1.5,
+  "peak_db": null,
+  "rms_db": -27
+ },
+ {
+  "t": 20.12,
+  "sound": "sparkle.mp3",
+  "tag": "white ground",
+  "len": 1.8,
+  "peak_db": null,
+  "rms_db": -28
+ },
+ {
+  "t": 29.64,
+  "sound": "laugh.mp3",
+  "tag": "tastes good",
+  "len": 1.6,
+  "peak_db": null,
+  "rms_db": -40
+ },
+ {
+  "t": 34.06,
+  "sound": "swing.mp3",
+  "tag": "save none",
+  "len": 1.03,
+  "peak_db": -15,
+  "rms_db": null
+ },
+ {
+  "t": 39.22,
+  "sound": "stone-drop.mp3",
+  "tag": "jar down",
+  "len": 0.52,
+  "peak_db": -12,
+  "rms_db": null
+ },
+ {
+  "t": 39.84,
+  "sound": "swing.mp3",
+  "tag": "whip to morning",
+  "len": 0.92,
+  "peak_db": -14,
+  "rms_db": null
+ },
+ {
+  "t": 40.94,
+  "sound": "gasp.mp3",
+  "tag": "worms gasp",
+  "len": 1.49,
+  "peak_db": -23,
+  "rms_db": null
+ },
+ {
+  "t": 42.3,
+  "sound": "bass-hit.mp3",
+  "tag": "stank",
+  "len": 0.79,
+  "peak_db": -20,
+  "rms_db": null
+ },
+ {
+  "t": 42.6,
+  "sound": "laugh.mp3",
+  "tag": "kid laughs",
+  "len": 1.0,
+  "peak_db": null,
+  "rms_db": -32
+ },
+ {
+  "t": 45.16,
+  "sound": "swing.mp3",
+  "tag": "whip to sabbath",
+  "len": 0.92,
+  "peak_db": -16,
+  "rms_db": null
+ },
+ {
+  "t": 47.29,
+  "sound": "bass-hit.mp3",
+  "tag": "three 0",
+  "len": 0.71,
+  "peak_db": -22,
+  "rms_db": null
+ },
+ {
+  "t": 48.81,
+  "sound": "bass-hit.mp3",
+  "tag": "three 1",
+  "len": 0.79,
+  "peak_db": -23,
+  "rms_db": null
+ },
+ {
+  "t": 50.29,
+  "sound": "bass-hit.mp3",
+  "tag": "three 2",
+  "len": 0.87,
+  "peak_db": -24,
+  "rms_db": null
+ },
+ {
+  "t": 55.12,
+  "sound": "swing.mp3",
+  "tag": "whip end 1",
+  "len": 0.92,
+  "peak_db": -22,
+  "rms_db": null
+ },
+ {
+  "t": 57.98,
+  "sound": "swing.mp3",
+  "tag": "whip end 2",
+  "len": 0.92,
+  "peak_db": -18,
+  "rms_db": null
+ },
+ {
+  "t": 59.38,
+  "sound": "bass-hit.mp3",
+  "tag": "end worms",
+  "len": 0.79,
+  "peak_db": -20,
+  "rms_db": null
+ }
+]
